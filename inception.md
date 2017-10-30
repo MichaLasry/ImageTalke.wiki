@@ -48,4 +48,4 @@ By github.
 
 ## Coding Conventions:
 https://github.com/airbnb/javascript.
-Main product components:
+## Main product components:
