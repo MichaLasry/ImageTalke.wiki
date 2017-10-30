@@ -1,4 +1,4 @@
-Our team :
+#Our team:
 Shira David
 Yael Yazdi
 Sapir Yehuda
