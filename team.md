@@ -9,10 +9,10 @@ The differences in our team :
 Our team includes five female students from all over the country. Our staff includes married and 
 single students.
 
-2.
+
 Customer Identification:
 
-3. 
+
 Other stakeholders
 
 Team values:
