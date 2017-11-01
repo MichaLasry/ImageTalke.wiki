@@ -49,3 +49,5 @@ By github.
 ## Coding Conventions:
 https://github.com/airbnb/javascript.
 ## Main product components:
+![project logo (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/2.gif)
+
