@@ -147,6 +147,7 @@ To put together a sentence and send: Go to the main screen and select a contact 
 
 All of the screen buttons and app behaviors will be represented by relevant images.
 
+To see recent calls with a contact, tap the contact on the main screen briefly.
 
 
 
