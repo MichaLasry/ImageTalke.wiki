@@ -40,6 +40,7 @@ this risk is **Critical**.
 
 ### CRC Cards & Class Diagrams
 
+![project logo (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/Doc1%20(1).pdf)
 ### Behaviour : Sequence and/or State Diagrams
 
 ### Persistence
