@@ -38,14 +38,15 @@ this risk is **Critical**.
 # UML Modeling
 ### Deployment Diagrams
 ![project logo (this one for is taken from basecamp - a project management service)]
-(https://github.com/MichaLasry/ImageTalke/commit/4c5622baebd997c67c37d2a8b2e0ad17f2f98d4c)
+(https://github.com/MichaLasry/ImageTalke/blob/master/2.png)
 
 ### CRC Cards & Class Diagrams
 
-![project logo (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/Doc1%20(1).pdf)
+![project logo (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/1.png)
 
 ### Behaviour : Sequence and/or State Diagrams
-
+![project logo (this one for is taken from basecamp - a project management service)]
+(https://github.com/MichaLasry/ImageTalke/blob/master/3.png)
 ### Persistence
 All data will be saved on a **Firebase** database. Database structure:
 
