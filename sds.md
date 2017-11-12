@@ -6,9 +6,7 @@ This document will outline in detail the software architecture and design for th
 * **Chat system** - Another primary requirement made by the client is the ability to send instant messages between Therapist and Patient.
 
 * **The risk is answered**: There is a difference between the therapist's relationship with the patient and between the patient and the therapist.
-
 Both parties will use with WhatsApp, and messages get pushed to the top when new messages come in.
-
 When the patient wants to send a message to the therapist he creates a sentence and sends to the appropriate contact, the sentence is sent when it is written (after conversion of the images) by WhatsApp.
 
 When the contact wants to send a message to the patient, they will send the message via a recording in WhatsApp.
