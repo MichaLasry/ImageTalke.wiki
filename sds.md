@@ -143,4 +143,3 @@ _**Test Plan Extension:**_
 
 Insert Image - Check if a file is an image and whether it is inserted into the image or sound track.
 
-### Wireframes
