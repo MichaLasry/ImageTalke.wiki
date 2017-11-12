@@ -15,6 +15,9 @@ this risk is **critical**.
 * **user interface** - present all the user's relevant data in a concise and easy to understand manner.
 
  **The risk is answered**: the risk of making the user experience too cumbersome. the patients are not "professionals" so they simply want to sent the needed information as fast as possible. The user interface will be centralized and easy to understand.
+
+this risk is **Medium**.
+
 ## Related Documentation
 * Risk Management
 * user manual
