@@ -10,6 +10,9 @@ Both parties will use with WhatsApp, and messages get pushed to the top when new
 When the patient wants to send a message to the therapist he creates a sentence and sends to the appropriate contact, the sentence is sent when it is written (after conversion of the images) by WhatsApp.
 When the contact wants to send a message to the patient, they will send the message via a recording in WhatsApp.
 
+* **user interface** - present all the user's relevant data in a concise and easy to understand manner.
+
+* **The risk is answered**: the risk of making the user experience too cumbersome. the patients are not "professionals" so they simply want to sent the needed information as fast as possible. The user interface will be centralized and easy to understand.
 ## Related Documentation
 * Risk Management
 * user manual
