@@ -63,8 +63,6 @@ All data will be saved on a **Firebase** database. Database structure:
 * The user will not need to register to the system.
 
 
-Security
-
 ### Initial Test Plan (optional)
 
 ### Wireframes
