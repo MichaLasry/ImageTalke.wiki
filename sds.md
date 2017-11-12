@@ -19,6 +19,7 @@ this risk is **Critical**.
 this risk is **Medium**.
 
 * **Inserting a new picture** - When a contact adds a picture to the patient to the database, the system may not recognize the image and there will be a problem converting the sentence.
+
 **The risk is answered**: When a contact inserts a picture into the application repository it will be forced to insert a caption or soundtrack describing the image.
 
 this risk is **Low**.
