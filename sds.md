@@ -37,15 +37,15 @@ this risk is **Critical**.
 * SDS Review Summary
 # UML Modeling
 ### Deployment Diagrams
-![project logo (this one for is taken from basecamp - a project management service)]
+![dd (this one for is taken from basecamp - a project management service)]
 (https://github.com/MichaLasry/ImageTalke/blob/master/2.png)
 
 ### CRC Cards & Class Diagrams
 
-![project logo (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/1.png)
+![crc (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/1.png)
 
 ### Behaviour : Sequence and/or State Diagrams
-![project logo (this one for is taken from basecamp - a project management service)]
+![behaviour (this one for is taken from basecamp - a project management service)]
 (https://github.com/MichaLasry/ImageTalke/blob/master/3.png)
 ### Persistence
 All data will be saved on a **Firebase** database. Database structure:
