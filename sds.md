@@ -51,7 +51,7 @@ All data will be saved on a **Firebase **database. Database structure:
 
  **Contacts**- All the contacts of that patient will be stored.
 
- **Images **- patient's patient database in order to assemble a sentence.
+ **Images**- patient's patient database in order to assemble a sentence.
 
  **Firebase Auth**- will store the databases of the user name necessary to register.
 
