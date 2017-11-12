@@ -137,9 +137,16 @@ All data will be saved on a **Firebase** database. Database structure:
 
 _**Test Plan:**_
 
-Trivial tests will be reviewed. For example, create a new contact / edit contact / delete an existing contact.
+For starters, we want to edit log in for the user -at the first time that we download the app. the log in will be ask by E-mail address and a code .
 
-_**Test Plan Extension:**_
+An option to enter a new contact:
+ we would like to introduce relevant contacts application as teacher, therapist, parents, Etc.
+To enter this data entry , go to the Contacts button and click Add/ Remove Contact.
+
+To put together a sentence and send: Go to the main screen and select a contact you want to talk to. select a category, Then select at the beginning of an optional sentence and build a sentence, and then click Send !.
+
+All of the screen buttons and app behaviors will be represented by relevant images.
+
 
 Insert Image - Check if a file is an image and whether it is inserted into the image or sound track.
 
