@@ -148,5 +148,5 @@ To put together a sentence and send: Go to the main screen and select a contact 
 All of the screen buttons and app behaviors will be represented by relevant images.
 
 
-Insert Image - Check if a file is an image and whether it is inserted into the image or sound track.
+
 
