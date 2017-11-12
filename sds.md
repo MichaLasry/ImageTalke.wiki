@@ -35,8 +35,11 @@ this risk is **Critical**.
 * user manual
 * sds
 * SDS Review Summary
+
 # UML Modeling
+
 ### Deployment Diagrams
+
 ![dd (this one for is taken from basecamp - a project management service)]
 (https://github.com/MichaLasry/ImageTalke/blob/master/2.png)
 
@@ -45,8 +48,10 @@ this risk is **Critical**.
 ![crc (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/1.png)
 
 ### Behaviour : Sequence and/or State Diagrams
+
 ![behaviour (this one for is taken from basecamp - a project management service)]
 (https://github.com/MichaLasry/ImageTalke/blob/master/3.png)
+
 ### Persistence
 All data will be saved on a **Firebase** database. Database structure:
 
