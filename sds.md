@@ -10,13 +10,18 @@ Both parties will use with WhatsApp, and messages get pushed to the top when new
 When the patient wants to send a message to the therapist he creates a sentence and sends to the appropriate contact, the sentence is sent when it is written (after conversion of the images) by WhatsApp.
 When the contact wants to send a message to the patient, they will send the message via a recording in WhatsApp.
 
-this risk is **critical**.
+this risk is **Critical**.
 
 * **user interface** - present all the user's relevant data in a concise and easy to understand manner.
 
  **The risk is answered**: the risk of making the user experience too cumbersome. the patients are not "professionals" so they simply want to sent the needed information as fast as possible. The user interface will be centralized and easy to understand.
 
 this risk is **Medium**.
+
+* **Inserting a new picture** - When a contact adds a picture to the patient to the database, the system may not recognize the image and there will be a problem converting the sentence.
+**The risk is answered**: When a contact inserts a picture into the application repository it will be forced to insert a caption or soundtrack describing the image.
+
+this risk is **Low**.
 
 ## Related Documentation
 * Risk Management
