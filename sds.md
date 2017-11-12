@@ -9,6 +9,7 @@ This document will outline in detail the software architecture and design for th
 Both parties will use with WhatsApp, and messages get pushed to the top when new messages come in.
 When the patient wants to send a message to the therapist he creates a sentence and sends to the appropriate contact, the sentence is sent when it is written (after conversion of the images) by WhatsApp.
 When the contact wants to send a message to the patient, they will send the message via a recording in WhatsApp.
+
 this risk is **critical**.
 
 * **user interface** - present all the user's relevant data in a concise and easy to understand manner.
