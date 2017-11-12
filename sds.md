@@ -62,7 +62,17 @@ All data will be saved on a **Firebase** database. Database structure:
 * The user interface will be simple and intuitive for use.
 * The user will not need to register to the system.
 
+###  Risk Management
+<tr>
+<td>0000</td>
+<td>1111</td>
+</tr>
+<tr>
+<td>2222</td>
+<td>3333</td>
+</tr>
 
 ### Initial Test Plan (optional)
+
 
 ### Wireframes
