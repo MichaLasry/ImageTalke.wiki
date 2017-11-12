@@ -128,5 +128,12 @@ All data will be saved on a **Firebase** database. Database structure:
 
 ### Initial Test Plan (optional)
 
+_**Test Plan:**_
+
+Trivial tests will be reviewed. For example, create a new contact / edit contact / delete an existing contact.
+
+_**Test Plan Extension:**_
+
+Insert Image - Check if a file is an image and whether it is inserted into the image or sound track.
 
 ### Wireframes
