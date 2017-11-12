@@ -125,6 +125,7 @@ All data will be saved on a **Firebase** database. Database structure:
 </tr>
 </tbody>
 </table>
+
 ### Initial Test Plan (optional)
 
 
