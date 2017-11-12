@@ -24,6 +24,12 @@ this risk is **Medium**.
 
 this risk is **Low**.
 
+* **Inability to express** - when the patient can not express himself by the given images.
+
+**The risk is answered**: The application will have an SOS button to read the desired contact.
+
+this risk is **Critical**.
+
 ## Related Documentation
 * Risk Management
 * user manual
