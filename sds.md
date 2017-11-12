@@ -43,7 +43,7 @@ this risk is **Critical**.
 ### Behaviour : Sequence and/or State Diagrams
 
 ### Persistence
-All data will be saved on a **Firebase **database. Database structure:
+All data will be saved on a **Firebase** database. Database structure:
 
  **Users**- will include all connections between patient and therapist.
 
