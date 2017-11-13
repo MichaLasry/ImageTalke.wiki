@@ -31,10 +31,8 @@ this risk is **Low**.
 this risk is **Critical**.
 
 ## Related Documentation
-* Risk Management
 * user manual
-* sds
-* SDS Review Summary
+
 
 # UML Modeling
 
