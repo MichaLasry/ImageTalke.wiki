@@ -131,10 +131,7 @@ All data will be saved on a **Firebase** database. Database structure:
 </tbody>
 </table>
 
-### Initial Test Plan (optional)
-
-_**Test Plan:**_
-
+### Product documentation
 For starters, we want to edit log in for the user -at the first time that we download the app. the log in will be ask by E-mail address and a code .
 
 An option to enter a new contact:
