@@ -30,10 +30,6 @@ this risk is **Low**.
 
 this risk is **Critical**.
 
-## Related Documentation
-* user manual
-
-
 # UML Modeling
 
 ### Deployment Diagrams
