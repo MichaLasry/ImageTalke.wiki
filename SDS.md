@@ -134,13 +134,13 @@ An option to enter a new contact:
  we would like to introduce relevant contacts application as teacher, therapist, parents, Etc.
 To enter this data entry , go to the Contacts button and click Add/ Remove Contact.
 
-![crc (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/pic1.PNG)
+![crc (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/pic2.PNG)
 
 
 
 To put together a sentence and send: Go to the main screen and select a contact you want to talk to. select a category, Then select at the beginning of an optional sentence and build a sentence, and then click Send !.
 
-![crc (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/pic2.PNG)
+![crc (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/pic1.PNG)
 
 
 All of the screen buttons and app behaviors will be represented by relevant images.
