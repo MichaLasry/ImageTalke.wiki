@@ -14,6 +14,10 @@
 # Task Management
 ### [Project Board link](https://github.com/MichaLasry/ImageTalke/projects/1)
 
+# Group roles
+
+Our team is dynamic and issues are assigned on "as needed"-basis.
+
 # User Stories
 
 1. As a patient I can go into the application.
