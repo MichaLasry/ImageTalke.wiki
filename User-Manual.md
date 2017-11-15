@@ -8,7 +8,7 @@ In each category to which the application will enter, it will be possible to for
 The app will say the sentence aloud and send WhatsApp message to the desired contact.
 This app will be linked to your child's iPad contacts so you can send the message.
 This way he can continue to communicate with those close to him, and even learn to put together a sentence, which is very difficult for people with speech disabilities.
-# enrollment
+# Renrollment
 
 Patient - You can register by clicking the "Login" button. You will then be asked to enter personal information - a name and a phone number. that's it! You're inside;)
 
