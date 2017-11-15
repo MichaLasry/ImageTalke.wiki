@@ -1,6 +1,6 @@
 # Iteration 0 - Zero Feature Release
 1. login- inscription.
-2. home page.
+2. home page / Patient page.
 3. Contact page - Link to the WhatsApp.
 4. Categories page.
 # Iteration Goals
