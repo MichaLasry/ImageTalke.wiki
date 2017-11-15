@@ -3,8 +3,11 @@
 * learn Development needed tools/language fundamentals.
 * Products outline (skelaton).
 * Create initial server.
-* register
-* divide work into iterations
+* register.
+* divide work into iterations.
+
+# Task Management
+### [Project Board link](https://github.com/MichaLasry/ImageTalke/projects/1)
 
 # User Stories
 
