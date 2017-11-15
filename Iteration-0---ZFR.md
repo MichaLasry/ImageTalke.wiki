@@ -3,7 +3,7 @@
 2. home page.
 3. contact page.
 4. Categories page.
-5. Page Handler - Link to the WhatsApp
+5. Contact page - Link to the WhatsApp
 
 # Iteration Goals
 
