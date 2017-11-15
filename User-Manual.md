@@ -10,6 +10,6 @@ This app will be linked to your child's iPad contacts so you can send the messag
 This way he can continue to communicate with those close to him, and even learn to put together a sentence, which is very difficult for people with speech disabilities.
 # Registration
 
-Patient - You can register by clicking the "Login" button. You will then be asked to enter personal information - a name and a phone number. that's it! You're inside;)
+**Patient** - You can register by clicking the "Login" button. You will then be asked to enter personal information - a name and a phone number. that's it! You're inside;)
 
-Contact - need to confirm membership invitation in whatsapp.
+**Contact** - need to confirm membership invitation in whatsapp.
