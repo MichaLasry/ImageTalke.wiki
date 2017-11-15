@@ -1,7 +1,7 @@
 # Iteration 0 - Zero Feature Release
 1. login- inscription.
 2. home page.
-3. contact page - Link to the WhatsApp.
+3. Contact page - Link to the WhatsApp.
 4. Categories page.
 # Iteration Goals
 
