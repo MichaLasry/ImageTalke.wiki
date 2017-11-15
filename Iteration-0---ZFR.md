@@ -1,3 +1,10 @@
+# Iteration 0 - Zero Feature Release
+1. login- inscription.
+2. home page.
+3. contact page.
+4. Categories page.
+5. Page Handler - Link to the WhatsApp
+
 # Iteration Goals
 
 * learn Development needed tools/language fundamentals.
