@@ -11,3 +11,7 @@ login- Login page. Please enter using a username and phone number.
 home - The home page contains contact selection, categories, image selection, sentence reading, and sending to a selected contact.
 ### To communicate:
 The patient should choose a contact, choose a desired category, click on pictures that express what he wants to say (hear the reading of the sentence),and send :)
+### add a picture:
+### add a contact:
+### delete a contact:
+
