@@ -36,4 +36,4 @@ Our team is dynamic and issues are assigned on "as needed"-basis.
 # Prototype
 The prototype was built by Angular based on the initial architecture of the prototype.
 
-Built a home page for the patient, this page has contacts, categories and images for assembling the sentences.
+Built a home page for the patient, this page has contacts, categories and images for assembling the sentences.----In order to reach this page, the patient will need to sign up on the login page with a user name and phone number.
