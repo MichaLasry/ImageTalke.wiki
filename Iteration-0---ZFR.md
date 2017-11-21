@@ -37,5 +37,5 @@ Our team is dynamic and issues are assigned on "as needed"-basis.
 The prototype was built by Angular based on the initial architecture of the prototype.
 
 Built a home page for the patient, this page has contacts, categories and images for assembling the sentences.  ----In order to reach this page, the patient will need to sign up on the login page with a user name and phone number.
-### Product documentation
-### [Project Board link](https://github.com/MichaLasry/ImageTalke/projects/1)
+# Product documentation
+### [Project Board link](https://github.com/MichaLasry/ImageTalke/wiki/Product-documentation)
