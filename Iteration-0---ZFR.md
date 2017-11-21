@@ -32,3 +32,7 @@ Our team is dynamic and issues are assigned on "as needed"-basis.
 10. As a patient I can click on Contacts to see all the contact information.
 11. As a contact I can see messages sent from the patient.
 12. As a contact I send a voicemail to the patient through WhatsApp.
+
+# Prototype
+The prototype was built by Angular based on the initial architecture of the prototype.
+
