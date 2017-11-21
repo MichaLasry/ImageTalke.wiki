@@ -14,4 +14,6 @@ The patient should choose a contact, choose a desired category, click on picture
 ### add a picture:
 ### add a contact:
 ### delete a contact:
+### Product on the contact (the therapist) side:
+
 
