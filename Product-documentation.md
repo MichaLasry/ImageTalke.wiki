@@ -14,7 +14,8 @@ The patient should choose a contact, choose a desired category, click on picture
 ### add a picture:
 ### add a contact:
 ### delete a contact:
+### Click the Help button:
 ### Product on the contact (the therapist) side:
-A group link in Whatsapp- where there is the patient and the contact. The contact can send a response back in inventions sending a voice message in the Whatsapp
+A group link in Whatsapp- where there is the patient and the contact. The contact can send a response back in inventions sending a voice message in the Whatsapp.
 
 
