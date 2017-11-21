@@ -38,4 +38,4 @@ The prototype was built by Angular based on the initial architecture of the prot
 
 Built a home page for the patient, this page has contacts, categories and images for assembling the sentences.  ----In order to reach this page, the patient will need to sign up on the login page with a user name and phone number.
 # Product documentation
-### [Project Board link](https://github.com/MichaLasry/ImageTalke/wiki/Product-documentation)
+### [Product documentation link](https://github.com/MichaLasry/ImageTalke/wiki/Product-documentation)
