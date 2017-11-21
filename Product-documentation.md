@@ -4,4 +4,8 @@ An application for patients (speech impairments) that will run on a tablet / sma
 * Patient
 * Contacts (Therapist)
 ### Product on the patient's side:
-A friend app that works for tablets.Easy to use and understandable.
+A friend app that works for tablets. Easy to use and understandable.
+### Page content:
+login- Login page. Please enter using a username and phone number.
+
+home - The home page contains contact selection, categories, image selection, sentence reading, and sending to a selected contact.
