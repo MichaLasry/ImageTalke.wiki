@@ -23,7 +23,7 @@ Main Product Features & Capabilities
 #  [Non-functional Requirements](https://github.com/MichaLasry/ImageTalke/wiki/Non-functional-Requirements)
 
 
-# ### [ Risk Management](https://github.com/MichaLasry/ImageTalke/wiki/Risk-Management)
+#  [ Risk Management](https://github.com/MichaLasry/ImageTalke/wiki/Risk-Management)
 
 
 ### Product documentation
