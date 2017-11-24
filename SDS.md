@@ -3,10 +3,10 @@
 Introduction Document Goals
 
 Main Product Features & Capabilities
-
+# Diagram:
 # UML Modeling
 
-### Deployment Diagrams
+### [Deployment Diagrams](https://github.com/MichaLasry/ImageTalke/wiki/Deployment-Diagrams)
 ![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/2.png)
 
 ### CRC Cards & Class Diagrams
