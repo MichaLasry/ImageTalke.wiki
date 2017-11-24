@@ -20,12 +20,8 @@ Main Product Features & Capabilities
 #  [Persistence](https://github.com/MichaLasry/ImageTalke/wiki/Persistence)
 
 
-### Non-functional Requirements
+#  [Non-functional Requirements](https://github.com/MichaLasry/ImageTalke/wiki/Non-functional-Requirements)
 
-* Firebase and WhatsApp response time will be quick.
-* The system will integrate with Firebase database.
-* The user interface will be simple and intuitive for use.
-* The user will not need to register to the system.
 
 ###  Risk Management
 <table>
