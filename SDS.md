@@ -9,9 +9,9 @@ Main Product Features & Capabilities
 ### [Deployment Diagrams](https://github.com/MichaLasry/ImageTalke/wiki/Deployment-Diagrams)
 
 
-### CRC Cards & Class Diagrams
+### [CRC Cards & Class Diagrams](https://github.com/MichaLasry/ImageTalke/wiki/CRC-Cards-&-Class-Diagrams)
 
-![crc (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/1.png)
+
 
 ### Behaviour : Sequence and/or State Diagrams
 
