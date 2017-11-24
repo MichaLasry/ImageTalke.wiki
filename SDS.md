@@ -1,5 +1,8 @@
 # SDS - Software Design Specification
 ### [Main Page](https://github.com/MichaLasry/ImageTalke/wiki/Main-Page)
+Introduction Document Goals
+
+Main Product Features & Capabilities
 
 # UML Modeling
 
