@@ -22,11 +22,7 @@ Our team is dynamic and issues are assigned on "as needed"-basis.
 
 # [Prototype](https://github.com/MichaLasry/ImageTalke/wiki/Prototype)
 
-
-
-
-
-
+the login page
 
 # Product documentation
 ### [Product documentation link](https://github.com/MichaLasry/ImageTalke/wiki/Product-documentation)
