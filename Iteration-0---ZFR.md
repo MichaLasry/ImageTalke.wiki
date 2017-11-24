@@ -18,20 +18,7 @@
 
 Our team is dynamic and issues are assigned on "as needed"-basis.
 
-# User Stories
-
-1. As a patient I can go into the application.
-2. As a patient I can compose sentences by pictures.
-3. As a patient I can send sentences to my contacts through WhatsApp.
-4. As a patient I can add contacts.
-5. As a patient I can add a picture.
-6. As a patient I can delete contacts.
-7. As a patient I can press a button to read the sentence before sending the message.
-8. The application can read a sentence constructed by images.
-9. As a patient I can call for help with the button.
-10. As a patient I can click on Contacts to see all the contact information.
-11. As a contact I can see messages sent from the patient.
-12. As a contact I send a voicemail to the patient through WhatsApp.
+# [User Stories](https://github.com/MichaLasry/ImageTalke/wiki/User-Stories)
 
 # Prototype
 The prototype was built by Angular based on the initial architecture of the prototype.
