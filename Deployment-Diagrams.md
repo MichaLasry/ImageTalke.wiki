@@ -1,2 +1,2 @@
-![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/2.png)
+![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/DeploymentDayagramM.JPG)
 
