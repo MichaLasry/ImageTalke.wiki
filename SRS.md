@@ -50,6 +50,6 @@
 
 לבסוף נפרט על דרישות ידועות בהן נרצה לערוך בירור עם הלקוחות.
 
-# 2.	[תרחישי שימוש](https://github.com/MichaLasry/ImageTalke/wiki/Use-Cases)
+# 2.	[תרחישי שימוש](https://github.com/MichaLasry/ImageTalke/wiki/%D7%AA%D7%A8%D7%97%D7%99%D7%A9%D7%99-%D7%A9%D7%99%D7%9E%D7%95%D7%A9)
 
 </div>
