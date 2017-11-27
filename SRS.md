@@ -50,5 +50,6 @@
 
 לבסוף נפרט על דרישות ידועות בהן נרצה לערוך בירור עם הלקוחות.
 
-# 2.	תרחישי שימוש –Use Cases
+# 2.	[תרחישי שימוש](https://github.com/MichaLasry/ImageTalke/wiki/Use-Cases)
+
 </div>
