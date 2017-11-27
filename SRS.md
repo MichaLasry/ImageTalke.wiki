@@ -8,7 +8,7 @@
 
 # 3.	[סיפורי משתמשים](https://github.com/MichaLasry/ImageTalke/wiki/%D7%A1%D7%99%D7%A4%D7%95%D7%A8%D7%99-%D7%9E%D7%A9%D7%AA%D7%9E%D7%A9%D7%99%D7%9D)
 
-# 4.	דרישות סביבה
+# 4.	[דרישות סביבה](https://github.com/MichaLasry/ImageTalke/wiki/%D7%93%D7%A8%D7%99%D7%A9%D7%95%D7%AA-%D7%A1%D7%91%D7%99%D7%91%D7%94)
 
 
 </div>
