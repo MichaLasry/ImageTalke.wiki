@@ -3,6 +3,13 @@
 * To connect all the limbs.
 * Continue to build the database.
 
+#  roles:
+* Yael - Work on the Gitab, Rauter.
+* Sapir - rafter, home page - design.
+
+## Schedule tasks:
+https://github.com/MichaLasry/ImageTalke/projects/1
+
 # Issue Management:
 # Current product status:
 ## Basic structure of the pages:
@@ -18,5 +25,4 @@ Contacts page.
 
 We created a routing between the pages by Router.
 
-## Schedule tasks:
-https://github.com/MichaLasry/ImageTalke/projects/1
+
