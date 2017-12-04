@@ -1,4 +1,8 @@
 #  Goals:
+* Finish the final design of an app.
+* To connect all the limbs.
+* Continue to build the database.
+
 # Issue Management:
 # Current product status:
 ## Basic structure of the pages:
