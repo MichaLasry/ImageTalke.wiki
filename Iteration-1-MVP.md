@@ -9,6 +9,8 @@
 
 ## Schedule tasks:
 https://github.com/MichaLasry/ImageTalke/projects/1
+## issues
+https://github.com/MichaLasry/ImageTalke/issues
 
 # Issue Management:
 # Current product status:
