@@ -19,3 +19,4 @@ Contacts page.
 We created a routing between the pages by Router.
 
 ## Schedule tasks:
+https://github.com/MichaLasry/ImageTalke/projects/1
