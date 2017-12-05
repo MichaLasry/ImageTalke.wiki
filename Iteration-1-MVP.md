@@ -1,5 +1,5 @@
 # Table of Contents:
-1.[Goalse](Goalse)
+1.
 
 
 #  Goals:
