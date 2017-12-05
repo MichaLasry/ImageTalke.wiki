@@ -1,5 +1,5 @@
 # Table of Contents:
-1. https://github.com/MichaLasry/ImageTalke/wiki/Iteration-1-MVP#goals
+1. [Goals](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-1-MVP#goals)
 2. https://github.com/MichaLasry/ImageTalke/wiki/Iteration-1-MVP#roles
 
 
