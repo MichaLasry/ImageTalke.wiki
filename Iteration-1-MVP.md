@@ -4,7 +4,7 @@
 3. [Schedule tasks](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-1-MVP#schedule-tasks)
 4. [Issues](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-1-MVP#issues)
 5. [Round / Retrospective Summary](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-1-MVP#round-/-retrospective-summary)
-6. [MainTaskBord - cope](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-1-MVP#maintaskbord)
+6. [MainTaskBord - Photo](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-1-MVP#maintaskbord)
 7. [Velocity](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-1-MVP#velocity)
 8. [Basic structure of the pages](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-1-MVP#basic-structure-of-the-pages)
 
