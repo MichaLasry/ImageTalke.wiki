@@ -15,6 +15,8 @@ https://github.com/MichaLasry/ImageTalke/issues
 # Round / Retrospective Summary:
 
 
+# velocity:
+
 
 # Issue Management:
 # Current product status:
