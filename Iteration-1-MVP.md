@@ -28,11 +28,11 @@ https://github.com/MichaLasry/ImageTalke/issues
 ##  velocity:
 Tracking for first time experience.
 
-** Strengths in this iteration:**
+**Strengths in this iteration:**
 
 The division of tasks for each member of the group, and the provision of dead time to the end of the assignment, proved to be more efficient.
 
-** Inertia weaknesses:**
+**Inertia weaknesses:**
 
 Failure to give proper time for the task of the week.
 **Product Status Now:**
