@@ -25,6 +25,8 @@ https://github.com/MichaLasry/ImageTalke/issues
 # Round / Retrospective Summary:
 
 
+
+https://github.com/MichaLasry/ImageTalke/blob/master/mainTaskBord.png
 #  velocity:
 Tracking for first time experience.
 
