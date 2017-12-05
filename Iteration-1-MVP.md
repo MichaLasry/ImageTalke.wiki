@@ -25,7 +25,7 @@ https://github.com/MichaLasry/ImageTalke/issues
 # Round / Retrospective Summary:
 
 
-##  velocity:
+#  velocity:
 Tracking for first time experience.
 
 **Strengths in this iteration:**
