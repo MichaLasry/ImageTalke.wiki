@@ -27,7 +27,7 @@ https://github.com/MichaLasry/ImageTalke/issues
 # Round / Retrospective Summary:
 
 # mainTaskBord:
-![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/mainTaskBord.png)
+![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/bord.png)
 
 #  velocity:
 Tracking for first time experience.
