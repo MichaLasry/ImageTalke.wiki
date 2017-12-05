@@ -12,6 +12,10 @@ https://github.com/MichaLasry/ImageTalke/projects/1
 ## issues
 https://github.com/MichaLasry/ImageTalke/issues
 
+# Round / Retrospective Summary:
+
+
+
 # Issue Management:
 # Current product status:
 ## Basic structure of the pages:
