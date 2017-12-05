@@ -4,3 +4,7 @@ Built a home page for the patient, this page has contacts, categories and images
 ### the login page
 We created the login page and the home page in Angular, here we added a screenshot of the screen.
 ![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/login.jpg)
+
+### Category pages 
+(illustration of one page of all category pages) - this page will be interpreted when the desired category is clicked.
+![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/login.jpg)
