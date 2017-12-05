@@ -1,8 +1,8 @@
 # Table of Contents:
-1. 
+1.Goals
 
 
-#  Goals:
+[Goals](1)#  Goals:
 * Finish the final design of an app.
 * To connect all the limbs.
 * Continue to build the database.
