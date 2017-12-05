@@ -1,6 +1,9 @@
 # Table of Contents:
 1. [Goals](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-1-MVP#goals)
-2. https://github.com/MichaLasry/ImageTalke/wiki/Iteration-1-MVP#roles
+2. [Roles](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-1-MVP#roles)
+3. [Schedule tasks](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-1-MVP#schedule_tasks)
+4. [Round / Retrospective Summary](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-1-MVP#round_/_retrospective_summary)
+5.[Round / Retrospective Summary](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-1-MVP#goals)
 
 
 #  Goals:
