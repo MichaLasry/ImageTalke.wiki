@@ -1,3 +1,7 @@
+# Table of Contents:
+1. 
+
+
 #  Goals:
 * Finish the final design of an app.
 * To connect all the limbs.
