@@ -26,9 +26,9 @@ https://github.com/MichaLasry/ImageTalke/projects/1
 ## issues
 https://github.com/MichaLasry/ImageTalke/issues
 
-# Round / Summary:
-
-#Retrospective 💯 :
+# Round Summary:
+prezentation
+# Retrospective  :
 The product contains a well-connected basic structure which includes preparation for dynamic presentation by users. In addition, we have added new components and the application has a broader meaning than the past. We renovated documents that lacked information and detailed what was happening behind the scenes.
 
 **Process, Methods & Tools**
