@@ -60,6 +60,8 @@ Construction of a router for the project.
 Opening Mail and FireBase Group and uploading images to FireBase.
 
 # Current product status:
+The product status: we design the pages: logIn page, home page,add contact page,add category page, category pages: animals, emotions, housewares, vehicles, and forms.
+- We made a rafter between the pages, and 
 ## Basic structure of the pages:
 App sign-in page.
 
