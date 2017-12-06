@@ -57,7 +57,6 @@ The materials of the lecture and the practice greatly helped us in this round es
 Construction of a router for the project.
 Opening Mail and FireBase Group and uploading images to FireBase.
 
-# Issue Management:
 # Current product status:
 ## Basic structure of the pages:
 App sign-in page.
