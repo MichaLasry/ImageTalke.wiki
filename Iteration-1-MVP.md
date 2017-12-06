@@ -18,6 +18,7 @@
 * Yael - Work on the Github, Rauter , login page.
 * Shira - Github, home page
 * Sapir - rauter, home page - design.
+* Mal
 
 ## Schedule tasks:
 https://github.com/MichaLasry/ImageTalke/projects/1
