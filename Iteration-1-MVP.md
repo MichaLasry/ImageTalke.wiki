@@ -88,7 +88,7 @@ We created a routing between the pages by Router.
 https://github.com/MichaLasry/ImageTalke/wiki/CRC-Cards-&-Class-Diagrams
 
 ### planning for iteration 2:
-uploading all the database to the Firebase. and connect is to the project.
-https://github.com/MichaLasry/ImageTalke/wiki/iteration-2
+
+[go to iter-2](https://github.com/MichaLasry/ImageTalke/wiki/iteration-2)
 
 
