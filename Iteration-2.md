@@ -1,3 +1,6 @@
 planing for iter-2:
 
--uploading all the database to the Firebase. and connect is to the project.
+* uploading all the database to the Firebase - and connect is to the project.
+* opened a dialog box - for adding a contact.
+* Link all category pages.
+* Finishing designs.
