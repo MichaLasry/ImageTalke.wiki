@@ -28,7 +28,7 @@ https://github.com/MichaLasry/ImageTalke/projects/1
 https://github.com/MichaLasry/ImageTalke/issues
 
 # Round Summary:
-![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/%D7%A1%D7%A7%D7%A8%20%D7%A1%D7%91%D7%911.pptx)
+![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/zer1.pptx)
 # Retrospective  :
 The product contains a well-connected basic structure which includes preparation for dynamic presentation by users. In addition, we have added new components and the application has a broader meaning than the past. we also make a contacts page with a function of attaches a picture to his profile;
 
