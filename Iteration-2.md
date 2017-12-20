@@ -4,3 +4,4 @@ planing for iter-2:
 * opened a dialog box - for adding a contact.
 * Link all category pages.
 * Finishing designs.
+* Material design - adding to the project
