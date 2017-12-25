@@ -82,7 +82,7 @@ App sign-in page.
 
 Home page - linking to all pages.
 
-Category array: shapes, emotions, animals, housewares, vehicles, colors, cookware, emotions, food, fruits, games, letters, numbers, places, social_networks, vegetales & vehicles.
+Categories array: vehicles, emotions, animals, housewares, cookware, food, fruits, vegetales, games, social_networks, letters, numbers, shapes, colors, places.
 
 Add-contact box dialog.
 
