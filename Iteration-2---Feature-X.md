@@ -58,7 +58,7 @@ More detailed planning is needed to improve progress. That is, an accurate defin
 -Database picture is build.                                                                                        
 -Login function is completed.                                                                                          
 -We finished design most pages.                                                                                 
--We opened a dialog box for add contact, including the option of add a picture from his cell.
+-We opened a dialog box for add contact.
 
 **Regulatory Compliance:**
 
@@ -73,7 +73,7 @@ Building the database was learned from the practice lesson.
 
 # Basic structure of the pages:
 
-# the implementaion in this iter is by CRC and Sequence Diagrams:
+### the implementaion in this iter is by CRC and Sequence Diagrams:
 [CRC](https://github.com/MichaLasry/ImageTalke/wiki/CRC-Cards-&-Class-Diagrams)
 
 [Sequence](https://github.com/MichaLasry/ImageTalke/wiki/Behaviour-:-Sequence-and-or-State-Diagrams)
