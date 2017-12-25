@@ -22,7 +22,7 @@ Malki -Conversion function - conversion between images and sentence Each image s
 
 Shira - The image will move when clicked in a text box, and go up when done.
 
-Sapir -* Dialog box - it will show only the box without the white around, adding a picture - it will show + and not what is written there and it will be in square form, changing the pictures names.
+Sapir - Dialog box - it will show only the box without the white around, adding a picture - it will show + and not what is written there and it will be in square form, changing the pictures names.
 
 Michal -  Connection the log in into the fireBase.
 ## Schedule tasks:
