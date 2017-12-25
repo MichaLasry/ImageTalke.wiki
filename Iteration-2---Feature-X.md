@@ -85,4 +85,4 @@ Building the database was learned from the practice lesson.
 * Conversion function - conversion the images to a sentence Each image should be converted to a word - adding words connecting between the images.
 * The image will move when clicked in a text box, and go up when done.
 * Dialog box - it will show only the box without the white around, adding a picture - it will show + and not what is written there and it will be in square form, changing the pictures names.
-Connection the log in into the fireBase.
+* Connection the log in to the fireBase.
