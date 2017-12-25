@@ -14,11 +14,12 @@
 Get started working on functionality:
 * Move a selected image from the Board to the send box
 * allow to add an account (log in - by the firebase)
+* conversion the images to a sentence Each image should be converted to a word.
 
 # Roles:
-Yael Yazdi -Arrange the pictures - a rafter that will work, a transition between pages, an array of pictures, try to get a nice background design for the home page.
+Yael Yazdi -Arrange the pictures - a ruter that will do a transition between pages, an array of pictures, try to get a nice background design for the home page.
 
-Malki -Conversion function - conversion between images and sentence Each image should be converted - adding words connecting between the images.
+Malki -Conversion function - conversion the images to a sentence Each image should be converted to a word - adding words connecting between the images.
 
 Shira - The image will move when clicked in a text box, and go up when done.
 
