@@ -72,6 +72,8 @@ We'll improve the pace in the next round.
 Building the database was learned from the practice lesson.
 
 # Basic structure of the pages:
+
+# 
 [CRC](https://github.com/MichaLasry/ImageTalke/wiki/CRC-Cards-&-Class-Diagrams)
 
 [Sequence](https://github.com/MichaLasry/ImageTalke/wiki/Behaviour-:-Sequence-and-or-State-Diagrams)
