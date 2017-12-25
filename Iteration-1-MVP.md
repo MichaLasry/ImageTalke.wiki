@@ -60,7 +60,7 @@ We have a general page for the LOGIN.
 Failure to meet the requirements to the end, there was a plan to connect all the pages but we got stuck in the connection,
 There is a risk of non-compliance, so from now on we will work in a more massive format until we achieve the desired results.
 
-**Working as a team:** 
+**Working as a team:**                                                                                             
 
 Until the last round we worked as a team very effectively, each team member contributed his best, when the team was in full coordination and meeting at least twice a week, during this round we stopped working together due to staff unavailability, Until we reached the understanding that the tasks need to be divided in a different way that has been discovered to be more efficient, we will divide the work at the beginning of each iteration into sub-tasks, where each team member must complete the task given to him until a specified date.
 
