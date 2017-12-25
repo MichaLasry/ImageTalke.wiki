@@ -88,7 +88,6 @@ Add-contact box dialog.
 
 Contacts page.
 
-We created a routing between the pages by Router.
 
 ### the implementaion in this iter is by CRC and Sequence Diagrams:
 [CRC](https://github.com/MichaLasry/ImageTalke/wiki/CRC-Cards-&-Class-Diagrams)
