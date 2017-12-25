@@ -7,7 +7,7 @@
 6. [MainTaskBord - Photo](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-2---Feature-X#maintaskbord)
 7. [Velocity](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-2---Feature-X#velocity)
 8. [Basic structure of the pages](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-2---Feature-X#basic-structure-of-the-pages)
-9. [CRC and sequence diagrams](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-2---Feature-X#the-implementaion-in-this-iter-is-by-crc-and-sequence-diagrams)
+9. [CRC and Sequence diagrams](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-2---Feature-X#the-implementaion-in-this-iter-is-by-crc-and-sequence-diagrams)
 10. [Planning for iteration 3](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-2---Feature-X#planning-for-iteration-3)
 
 # Goals:
