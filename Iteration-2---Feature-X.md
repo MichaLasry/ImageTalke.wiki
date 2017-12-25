@@ -71,4 +71,7 @@ We'll improve the pace in the next round.
 
 # Basic structure of the pages:
 ## the implementaion in this iter is by CRC and Sequence Diagrams:
+https://github.com/MichaLasry/ImageTalke/wiki/CRC-Cards-&-Class-Diagrams
+
+
 # planning for iteration 3:
