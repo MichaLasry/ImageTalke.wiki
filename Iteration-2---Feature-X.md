@@ -46,6 +46,8 @@ The tasks' division for each member of the group, was efficient.
 Time estimation needs additional calculation.
 More detailed planning is needed to improve progress. That is, an accurate definition of the tasks, will facilitate understanding.
 
+**Product Status Now:**
+
 **Regulatory Compliance:**
 
 **Working as a team:**
