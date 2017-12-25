@@ -76,7 +76,7 @@ We'll improve the pace in the next round.
 
 Building the database was learned from the practice lesson.
 
-# Basic structure of the pages:
+# Basic pages structure:
 
 ### the implementaion in this iter is by CRC and Sequence Diagrams:
 [CRC](https://github.com/MichaLasry/ImageTalke/wiki/CRC-Cards-&-Class-Diagrams)
