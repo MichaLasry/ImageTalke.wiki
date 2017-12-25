@@ -38,7 +38,7 @@ Instead of a new page to add a contact - we created a dialog box that opens, fil
 ### Process, Methods & Tools
 
 Code is effective by using new ANGULAR2 tools. We used Visual Studio Code as our main developing environment. We worked at the same time so everyone worked on the same account to keep the changes.
-We added
+We added to the project
 
 
 
