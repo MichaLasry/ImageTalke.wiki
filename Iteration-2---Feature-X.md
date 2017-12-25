@@ -12,12 +12,15 @@
 
 # Goals:
 Get started working on functionality:
-* Move a selected image from the Board to the send box
-* allow to add an account (log in - by the firebase)
-* conversion the images to a sentence Each image should be converted to a word.
+* uploading all the database to the Firebase - and connect is to the project.
+* opened a dialog box - for adding a contact,( and design it).
+* Link all category pages.
+* Finishing designs.
+* Material design - adding to the project.
+
 
 # Roles:
-Yael Yazdi -worked on GitavArrange the pictures - a ruter that will do a transition between pages, an array of pictures, try to get a nice background design for the home page.
+Yael Yazdi -worked on Gitav Arrange the pictures - a ruter that will do a transition between pages, an array of pictures, try to get a nice background design for the home page.
 
 Malki -worked on Gitav - conversion the images to a sentence Each image should be converted to a word - adding words connecting between the images.
 
