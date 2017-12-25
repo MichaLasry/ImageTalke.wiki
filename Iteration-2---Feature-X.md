@@ -13,6 +13,8 @@
 # Goals:
 Get started working on functionality:
 * Move a selected image from the Board to the send box
+* allow to add an account (log in - by the firebase)
+
 # Roles:
 ## Schedule tasks:
 https://github.com/MichaLasry/ImageTalke/projects/1
