@@ -70,5 +70,5 @@ We'll improve the pace in the next round.
 **Lessons from the lecture or practice:**
 
 # Basic structure of the pages:
-## the implementaion in this iter is by CRC and Sequence Diagrams :
+## the implementaion in this iter is by CRC and Sequence Diagrams:
 # planning for iteration 3:
