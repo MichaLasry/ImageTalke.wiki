@@ -8,7 +8,7 @@
 7. [Velocity](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-2---Feature-X#velocity)
 8. [Basic structure of the pages](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-2---Feature-X#basic-structure-of-the-pages)
 9. [CRC Cards](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-2---Feature-X#the-implementaion-in-this-iter-is-by-crc)
-10. [Planning for iteration 2](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-2---Feature-X#planning-for-iteration-2)
+10. [Planning for iteration 3](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-2---Feature-X#planning-for-iteration-3)
 
 # Goals:
 Get started working on functionality:
