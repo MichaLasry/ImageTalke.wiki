@@ -19,13 +19,13 @@
 
 
 # Roles:
-Yael Yazdi -worked on Gitav, Design dialog box, Login page - the view (and small test),Add categories to array
+Yael Yazdi -worked on Gitav, Design dialog box, Login page - the view (and small test),Add categories to array.
 
-Shira - Design dialog box, home page, Working with icons, Add categories to array
+Shira - Design dialog box, home page, Working with icons, Add categories to array.
 
-Malki -worked on Gitav, Working with icons(Find icons, rename images)
+Malki -worked on Gitav, Working with icons(Find icons, rename images).
 
-Sapir - Design dialog box,Login page - the view (and small test)
+Sapir - Design dialog box.
 
 Michal - worked on Gitav(Round Summary) 
 ## Schedule tasks:
