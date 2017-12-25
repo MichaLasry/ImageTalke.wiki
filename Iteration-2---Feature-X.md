@@ -17,9 +17,13 @@ Get started working on functionality:
 
 # Roles:
 Yael Yazdi -Arrange the pictures - a rafter that will work, a transition between pages, an array of pictures, try to get a nice background design for the home page.
+
 Malki -Conversion function - conversion between images and sentence Each image should be converted - adding words connecting between the images.
+
 Shira - The image will move when clicked in a text box, and go up when done.
+
 Sapir -* Dialog box - it will show only the box without the white around, adding a picture - it will show + and not what is written there and it will be in square form, changing the pictures names.
+
 Michal -  Connection the log in into the fireBase.
 ## Schedule tasks:
 https://github.com/MichaLasry/ImageTalke/projects/1
