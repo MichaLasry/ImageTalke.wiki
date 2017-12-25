@@ -33,7 +33,7 @@ https://github.com/MichaLasry/ImageTalke/issues
 # Round Summary:
 We linked the pages of the Categories by an array that found on the home page,In each category selection, the array is changed.
 
-Instead of a new page to add a contact - we created a dialog box that opens, fills and closes on the same page (on the home page)
+Instead of a new page to add a contact - we created a dialog box that opens, fills and closes on the same page (on the home page), We added images to the fireBase.
 # Retrospective :
 # mainTaskBord:
 ![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/image.png)
