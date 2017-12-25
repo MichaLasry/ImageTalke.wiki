@@ -35,9 +35,11 @@ We linked the pages of the Categories by an array that found on the home page,In
 
 Instead of a new page to add a contact - we created a dialog box that opens, fills and closes on the same page (on the home page), We added images to the fireBase.
 
+### Process, Methods & Tools
+
 Code is effective by using new ANGULAR2 tools. We used Visual Studio Code as our main developing environment. Each of us written his code on his own local machine while we performed the actual merging, building and compiling on a single machine. In order to enable registration we have made use of Firebase by open an common account at Gmail.
 
-### Process, Methods & Tools
+
 # Retrospective :
 # mainTaskBord:
 ![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/image.png)
