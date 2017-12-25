@@ -35,8 +35,7 @@ We linked the pages of the Categories by an array that found on the home page,In
 Instead of a new page to add a contact - we created a dialog box that opens, fills and closes on the same page (on the home page)
 # Retrospective :
 # mainTaskBord:
-![dd (this one for is taken from basecamp - a project management service)]
-(https://github.com/MichaLasry/ImageTalke/blob/master/image.png)
+![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/image.png)
 # velocity:
 **Strengths in this iteration:**
 
