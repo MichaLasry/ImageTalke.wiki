@@ -69,6 +69,8 @@ We'll improve the pace in the next round.
 
 **Lessons from the lecture or practice:**
 
+Building the database was learned from the practice lesson.
+
 # Basic structure of the pages:
 ## the implementaion in this iter is by CRC and Sequence Diagrams:
 https://github.com/MichaLasry/ImageTalke/wiki/CRC-Cards-&-Class-Diagrams
