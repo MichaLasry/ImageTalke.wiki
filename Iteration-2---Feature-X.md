@@ -80,3 +80,10 @@ Building the database was learned from the practice lesson.
 
 
 # planning for iteration 3:
+Arrange the pictures - a ruter that will do a transition between pages, an array of pictures, try to get a nice background design for the home page.
+Conversion function - conversion the images to a sentence Each image should be converted to a word - adding words connecting between the images.
+
+The image will move when clicked in a text box, and go up when done.
+
+Dialog box - it will show only the box without the white around, adding a picture - it will show + and not what is written there and it will be in square form, changing the pictures names.
+Connection the log in into the fireBase.
