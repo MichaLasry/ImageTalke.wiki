@@ -64,7 +64,8 @@ There is a risk of non-compliance, so from now on we will work in a more massive
 
 Until the last round we worked as a team very effectively, each team member contributed his best, when the team was in full coordination and meeting at least twice a week, during this round we stopped working together due to staff unavailability, Until we reached the understanding that the tasks need to be divided in a different way that has been discovered to be more efficient, we will divide the work at the beginning of each iteration into sub-tasks, where each team member must complete the task given to him until a specified date.
 
-**Lessons from the lecture or practice:**                                                                                                                                                                                                                                                                                                                                                                                    
+**Lessons from the lecture or practice:** 
+                                                                                                                                                                                                                                                                                                                                                                                   
 The materials of the lecture and the practice greatly helped us in this round especially the practice:
 Construction of a router for the project.
 Opening Mail and FireBase Group and uploading images to FireBase.
