@@ -58,7 +58,7 @@ More detailed planning is needed to improve progress. That is, an accurate defin
 -Database picture is build.                                                                                        
 -Login function is completed.                                                                                          
 -We finished design most pages.                                                                                 
--We opened a dialog box for add contact.
+-We opened a dialog box for add contact, include an option of apload a picture from his own phone.
 -routing 
 
 **Regulatory Compliance:**
