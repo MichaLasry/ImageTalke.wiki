@@ -31,6 +31,7 @@ https://github.com/MichaLasry/ImageTalke/projects/1
 ## issues
 https://github.com/MichaLasry/ImageTalke/issues
 # Round Summary:
+We linked the pages of the Categories by an array that found on the home page,In each category selection, the array is changed.
 # Retrospective :
 # mainTaskBord:
 # velocity:
