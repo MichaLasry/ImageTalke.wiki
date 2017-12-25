@@ -36,7 +36,11 @@ https://github.com/MichaLasry/ImageTalke/issues
 # velocity:
 **Strengths in this iteration:**
 
+The tasks' division for each member of the group, was efficient.
+
 **Iteration weaknesses:**
+
+Time estimation needs additional calculation.
 
 **Regulatory Compliance:**
 
