@@ -37,8 +37,8 @@ Instead of a new page to add a contact - we created a dialog box that opens, fil
 
 ### Process, Methods & Tools
 
-Code is effective by using new ANGULAR2 tools. We used Visual Studio Code as our main developing environment. We worked at the time so everyone worked on the same account to keep the changes.
-building and compiling on a single machine. In order to enable registration we have made use of Firebase by open an common account at Gmail.
+Code is effective by using new ANGULAR2 tools. We used Visual Studio Code as our main developing environment. We worked at the same time so everyone worked on the same account to keep the changes.
+
 
 
 # Retrospective :
@@ -56,8 +56,8 @@ More detailed planning is needed to improve progress. That is, an accurate defin
 
 **Product Status Now:**
 
--Database picture is build.                                                                                        
--Login function is completed.
+Database picture is build.                                                                                        
+Login function is completed.
 
 
 **Regulatory Compliance:**
