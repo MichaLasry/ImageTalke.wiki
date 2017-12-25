@@ -19,14 +19,15 @@
 
 
 # Roles:
-Yael Yazdi -worked on Gitav, Design dialog box, Login page - the view (and small test)
-Arrange the pictures - a ruter that will do a transition between pages, an array of pictures, try to get a nice background design for the home page.
+Yael Yazdi -worked on Gitav, Design dialog box, Login page - the view (and small test),Add categories to array
 
-Malki -worked on Gitav -
-Shira - Design dialog box, home page 
+Malki -worked on Gitav 
+
+Shira - Design dialog box, home page, Add categories to array
+
 Sapir - Design dialog box,Login page - the view (and small test)
 
-Michal -  Connection the log in into the fireBase.
+Michal -  
 ## Schedule tasks:
 https://github.com/MichaLasry/ImageTalke/projects/1
 ## issues
