@@ -65,7 +65,7 @@ More detailed planning is needed to improve progress. That is, an accurate defin
 
 **Regulatory Compliance:**
 
-we improved the regulatory, but the navigate categories pages is not working yet.
+we improved the regulatory, but navigate categories pages is not working yet.
 
 **Working as a team:**
 
