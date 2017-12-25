@@ -21,13 +21,13 @@
 # Roles:
 Yael Yazdi -worked on Gitav, Design dialog box, Login page - the view (and small test),Add categories to array
 
-Malki -worked on Gitav, Working with icons(Find icons, rename images)
-
 Shira - Design dialog box, home page, Add categories to array
+
+Malki -worked on Gitav, Working with icons(Find icons, rename images)
 
 Sapir - Design dialog box,Login page - the view (and small test)
 
-Michal -  
+Michal - worked on Gitav(Round Summary) 
 ## Schedule tasks:
 https://github.com/MichaLasry/ImageTalke/projects/1
 ## issues
