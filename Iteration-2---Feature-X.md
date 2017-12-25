@@ -55,7 +55,7 @@ The tasks' division for each member of the group, was efficient.
 Time estimation needs additional calculation.
 More detailed planning is needed to improve progress. That is, an accurate definition of the tasks, will facilitate understanding.
 
-**Product Status Now:**
+**Product Status Now:**                                                        
 
 -Database picture is build.                                                                                        
 -Login function is completed.                                                                                          
