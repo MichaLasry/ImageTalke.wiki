@@ -11,6 +11,8 @@
 10. [Planning for iteration 2](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-1-MVP#planning-for-iteration-2)
 
 # Goals:
+Get started working on functionality:
+* Move a selected image from the Board to the send box
 # Roles:
 ## Schedule tasks:
 https://github.com/MichaLasry/ImageTalke/projects/1
