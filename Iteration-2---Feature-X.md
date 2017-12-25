@@ -65,6 +65,8 @@ More detailed planning is needed to improve progress. That is, an accurate defin
 
 **Regulatory Compliance:**
 
+we improved the regulatory, but the navigate between categories pages is not working yet.
+
 **Working as a team:**
 
 Task devision was good, but the progress have been a little slowly.
