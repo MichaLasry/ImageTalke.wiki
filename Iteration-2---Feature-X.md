@@ -62,6 +62,7 @@ More detailed planning is needed to improve progress. That is, an accurate defin
 -We finished design most pages.                                                                                 
 -We opened a dialog box for add contact, include an option of apload a picture from his phone.                         
 -proper routing through the 'Login', 'add contact', to home page. 
+
 **Regulatory Compliance:**
 
 **Working as a team:**
