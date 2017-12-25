@@ -19,13 +19,12 @@
 
 
 # Roles:
-Yael Yazdi -worked on Gitav, Design dialog box Arrange the pictures - a ruter that will do a transition between pages, an array of pictures, try to get a nice background design for the home page.
+Yael Yazdi -worked on Gitav, Design dialog box, Login page - the view (and small test)
+Arrange the pictures - a ruter that will do a transition between pages, an array of pictures, try to get a nice background design for the home page.
 
-Malki -worked on Gitav - conversion the images to a sentence Each image should be converted to a word - adding words connecting between the images.
-
-Shira - Design dialog box, The image will move when clicked in a text box, and go up when done.
-
-Sapir - Design dialog box, - it will show only the box without the white around, adding a picture - it will show + and not what is written there and it will be in square form, changing the pictures names.
+Malki -worked on Gitav -
+Shira - Design dialog box, home page 
+Sapir - Design dialog box,Login page - the view (and small test)
 
 Michal -  Connection the log in into the fireBase.
 ## Schedule tasks:
