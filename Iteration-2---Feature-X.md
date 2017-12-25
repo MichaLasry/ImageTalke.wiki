@@ -69,6 +69,5 @@ We'll improve the pace in the next round.
 
 **Lessons from the lecture or practice:**
 
-# Current product status:
 # Basic structure of the pages:
 # planning for iteration 3:
