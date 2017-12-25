@@ -58,7 +58,7 @@ More detailed planning is needed to improve progress. That is, an accurate defin
 **Product Status Now:**
 
 -Database picture is build.                                                                                        
--Login function is completed.
+-Login function is completed.                                                                                          
 -We finished design most pages.                                                                                 
 -We opened a dialog box for add contact.
 
