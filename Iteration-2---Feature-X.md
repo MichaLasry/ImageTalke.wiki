@@ -31,6 +31,7 @@ https://github.com/MichaLasry/ImageTalke/projects/1
 ## issues
 https://github.com/MichaLasry/ImageTalke/issues
 # Round Summary:
+# Retrospective :
 We linked the pages of the Categories by an array that found on the home page,In each category selection, the array is changed.
 
 Instead of a new page to add a contact - we created a dialog box that opens, fills and closes on the same page (on the home page), We added images to the fireBase.
@@ -40,9 +41,6 @@ Instead of a new page to add a contact - we created a dialog box that opens, fil
 Code is effective by using new ANGULAR2 tools. We used Visual Studio Code as our main developing environment. We worked at the same time so everyone worked on the same account to keep the changes.
 We added angular material to the project And we used it in the dialog box.
 
-
-
-# Retrospective :
 # mainTaskBord:
 ![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/image.png)
 # Velocity:
