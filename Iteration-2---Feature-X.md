@@ -78,6 +78,18 @@ Building the database was learned from the practice lesson.
 
 # Basic pages structure:
 
+App sign-in page.
+
+Home page - linking to all pages.
+
+Category array: shapes, emotions, animals, housewares, vehicles, .
+
+Add-contact box dialog.
+
+Contacts page.
+
+We created a routing between the pages by Router.
+
 ### the implementaion in this iter is by CRC and Sequence Diagrams:
 [CRC](https://github.com/MichaLasry/ImageTalke/wiki/CRC-Cards-&-Class-Diagrams)
 
@@ -86,7 +98,7 @@ Building the database was learned from the practice lesson.
 
 # planning for iteration 3:
 * Arrange the Categories - a ruter that will do a transition between pages, an array of pictures, try to get a nice background design for the home page.
-* Conversion function - conversion the images to a sentence Each image should be converted to a word - adding words Behind the images.
+* Conversion function - conversion the images to a sentence Each image should be converted to a word - adding words connecting between the images.
 * The image will move when clicked in a text box, and go up when done.
 * Dialog box - it will show only the box without the white around, adding a picture - it will show + and not what is written there and it will be in square form, changing the pictures names.
 * Connection the log in to the fireBase.
