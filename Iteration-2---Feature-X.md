@@ -42,6 +42,7 @@ The tasks' division for each member of the group, was efficient.
 **Iteration weaknesses:**
 
 Time estimation needs additional calculation.
+More detailed planning is needed to improve progress.
 
 **Regulatory Compliance:**
 
