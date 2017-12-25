@@ -1,1 +1,25 @@
 # Table of Contents:
+1. [Goals](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-1-MVP#goals)
+2. [Roles](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-1-MVP#roles)
+3. [Schedule tasks](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-1-MVP#schedule-tasks)
+4. [Issues](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-1-MVP#issues)
+5. [Round / Retrospective Summary](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-1-MVP#round-/-retrospective-summary)
+6. [MainTaskBord - Photo](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-1-MVP#maintaskbord)
+7. [Velocity](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-1-MVP#velocity)
+8. [Basic structure of the pages](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-1-MVP#basic-structure-of-the-pages)
+9. [CRC Cards](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-1-MVP#the-implementaion-in-this-iter-is-by-crc)
+10. [Planning for iteration 2](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-1-MVP#planning-for-iteration-2)
+
+# Goals:
+# Roles:
+## Schedule tasks:
+https://github.com/MichaLasry/ImageTalke/projects/1
+## issues
+https://github.com/MichaLasry/ImageTalke/issues
+# Round Summary:
+# Retrospective :
+# mainTaskBord:
+# velocity:
+# Current product status:
+# Basic structure of the pages:
+# planning for iteration 3:
