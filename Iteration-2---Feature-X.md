@@ -39,7 +39,7 @@ Instead of a new page to add a contact - we created a dialog box that opens, fil
 # Retrospective :
 # mainTaskBord:
 ![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/image.png)
-# velocity:
+# Velocity:
 **Strengths in this iteration:**
 
 The tasks' division for each member of the group, was efficient.
