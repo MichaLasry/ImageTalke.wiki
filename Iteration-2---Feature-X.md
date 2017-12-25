@@ -34,6 +34,11 @@ https://github.com/MichaLasry/ImageTalke/issues
 # Retrospective :
 # mainTaskBord:
 # velocity:
+**Strengths in this iteration:**
+**Iteration weaknesses:**
+**Regulatory Compliance:**
+**Working as a team:**
+**Lessons from the lecture or practice:**
 # Current product status:
 # Basic structure of the pages:
 # planning for iteration 3:
