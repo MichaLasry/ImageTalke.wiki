@@ -44,7 +44,7 @@ Code is effective by using new ANGULAR2 tools. We used Visual Studio Code as our
 We added angular material to the project And we used it in the dialog box.
 
 # mainTaskBord:
-![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/image.png)
+![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/mainTaskBord3.png)
 # Velocity:
 **Strengths in this iteration:**
 
