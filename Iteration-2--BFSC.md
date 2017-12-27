@@ -32,7 +32,7 @@ Michal - worked on Gitav(Round Summary)
 https://github.com/MichaLasry/ImageTalke/projects/1
 ## issues
 https://github.com/MichaLasry/ImageTalke/issues
-# Round Summary:
+
 # Retrospective :
 We linked the pages of the Categories by an array that found on the home page,In each category selection, the array is changed.
 
