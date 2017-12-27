@@ -72,7 +72,7 @@ we improved the regulatory, but routing categories pages is not working yet.
 Task devision was good, but the progress have been a little slowly.
 We'll improve the pace in the next round.
 
-## [Customer page:](https://github.com/MichaLasry/ImageTalke/wiki/Customer-Page)
+## [Customer page](https://github.com/MichaLasry/ImageTalke/wiki/Customer-Page)
 
 **Lessons from the lecture or practice:**
 
