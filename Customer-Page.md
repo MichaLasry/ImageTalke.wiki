@@ -18,6 +18,9 @@ Presentation of initial functionality to the customer and the client's approval 
 
 Clarifying the security issue, the customer's consent to the security system.
 
+**Fifth step**
+
+Presentation of the done product to the customer and final improvements according to the customer's requirements.
 
 
 
