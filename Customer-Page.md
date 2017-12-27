@@ -8,7 +8,17 @@ Presenting user stories to the customer according to his / her requirements.
 
 **Second step:** 
 
-Introducing the ui interface and understanding customer requirements for details.
+Introducing the UI interface and understanding customer requirements for details.
+
+**Third step:**
+
+Presentation of initial functionality to the customer and the client's approval of the current state of the enterprise.
+
+**Fourth step:**
+
+Clarifying the security issue, the customer's consent to the security system.
+
+
 
 
 
