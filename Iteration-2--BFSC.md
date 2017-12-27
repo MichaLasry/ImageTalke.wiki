@@ -73,7 +73,7 @@ Task devision was good, but the progress have been a little slowly.
 We'll improve the pace in the next round.
 
 ## Customer page:
-
+![dd (this one for is taken from basecamp - a project management service)](![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/mainTaskBord3.png))
 **Lessons from the lecture or practice:**
 
 Building the database was learned from the practice lesson.
