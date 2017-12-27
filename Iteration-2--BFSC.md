@@ -27,7 +27,7 @@ Malki -worked on Gitav, Working with icons(Find icons, rename images).
 
 Sapir - Design dialog box.
 
-Michal - worked on Gitav(Round Summary) 
+Michal - worked on Github(Round Summary) 
 ## Schedule tasks:
 https://github.com/MichaLasry/ImageTalke/projects/1
 ## issues
@@ -71,6 +71,8 @@ we improved the regulatory, but routing categories pages is not working yet.
 
 Task devision was good, but the progress have been a little slowly.
 We'll improve the pace in the next round.
+
+## Customer page:
 
 **Lessons from the lecture or practice:**
 
