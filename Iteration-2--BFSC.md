@@ -1,14 +1,14 @@
 # Table of Contents:
-1. [Goals](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-2---Feature-X#goals)
-2. [Roles](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-2---Feature-X#roles)
-3. [Schedule tasks](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-2---Feature-X#schedule-tasks)
-4. [Issues](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-2---Feature-X#issues)
-5. [Round / Retrospective Summary](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-2---Feature-X#round-/-retrospective-summary)
-6. [MainTaskBord - Photo](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-2---Feature-X#maintaskbord)
-7. [Velocity](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-2---Feature-X#velocity)
-8. [Basic pages structure](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-2---Feature-X#basic-pages-structure)
-9. [CRC and Sequence diagrams](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-2---Feature-X#the-implementaion-in-this-iter-is-by-crc-and-sequence-diagrams)
-10. [Planning for iteration 3](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-2---Feature-X#planning-for-iteration-3)
+1. [Goals](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-2--BFSC#goals)
+2. [Roles](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-2--BFSC#roles)
+3. [Schedule tasks](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-2--BFSC#schedule-tasks)
+4. [Issues](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-2--BFSC#issues)
+5. [Round / Retrospective Summary](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-2--BFSC#round-/-retrospective-summary)
+6. [MainTaskBord - Photo](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-2--BFSC#maintaskbord)
+7. [Velocity](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-2--BFSC#velocity)
+8. [Basic pages structure](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-2--BFSC#basic-pages-structure)
+9. [CRC and Sequence diagrams](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-2--BFSC#the-implementaion-in-this-iter-is-by-crc-and-sequence-diagrams)
+10. [Planning for iteration 3](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-2--BFSC#planning-for-iteration-3)
 
 # Goals:
 * uploading all the database to the Firebase - and connect is to the project.
