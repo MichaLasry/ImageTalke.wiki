@@ -1,2 +1,2 @@
 
-![crc (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/CRCARD.JPG)
+![crc (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/CRCARD.JPG)
