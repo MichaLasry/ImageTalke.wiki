@@ -7,6 +7,6 @@ We created the login page and the home page in Angular, here we added a screensh
 
 ### Category page
 (illustration of one page of all category pages) - this page will be interpreted when the desired category is clicked.
-![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/Cate.JPG)
+![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/categoris.png)
 ### Home Page - Preliminary View
-![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/h2.JPG)
+![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/home.png)
