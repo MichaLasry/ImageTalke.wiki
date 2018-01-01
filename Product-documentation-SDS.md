@@ -10,7 +10,7 @@ To enter this data entry , go to the Contacts button and click Add/ Remove Conta
 
 To put together a sentence and send: Go to the main screen and select a contact you want to talk to. select a category, Then select at the beginning of an optional sentence and build a sentence, and then click Send !.
 
-![crc (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/pic1.PNG)
+![crc (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/image%20(3).png)
 
 
 All of the screen buttons and app behaviors will be represented by relevant images.
