@@ -39,7 +39,7 @@ Code is effective by using new ANGULAR2 tools. We used Visual Studio Code as our
 
 
 # mainTaskBord:
-![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/bord.png)
+![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/bord.png)
 
 #  velocity:
 Tracking for first time experience.
