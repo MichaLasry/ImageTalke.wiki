@@ -19,15 +19,16 @@
 * Connection the log in to the firebase.
 
 # Roles:
-Yael Yazdi -worked on Gitav, Design dialog box, Login page - the view (and small test),Add categories to array.
+Yael Yazdi -
 
-Shira - Design dialog box, home page, Working with icons, Add categories to array.
+Shira - 
 
-Malki -worked on Gitav, Working with icons(Find icons, rename images).
+Malki -
 
-Sapir - Design dialog box.
+Sapir -
 
-Michal - worked on Github(Round Summary) 
+Michal - 
+ 
 ## Schedule tasks:
 https://github.com/MichaLasry/ImageTalke/projects/1
 ## issues
