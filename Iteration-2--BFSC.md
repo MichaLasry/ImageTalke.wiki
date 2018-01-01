@@ -11,7 +11,7 @@
 10. [Planning for iteration 3](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-2--BFSC#planning-for-iteration-3)
 
 # Goals:
-* uploading all the picthers database to the Firebase - and connect is to the project.
+* uploading all the pictures database to the firebase - and connect is to the project.
 * opened a dialog box - for adding a contact,( and design it).
 * Link all category pages.
 * Finishing designs.
@@ -19,15 +19,15 @@
 
 
 # Roles:
-Yael Yazdi -worked on Gitav, Design dialog box, Login page - the view (and small test),Add categories to array.
+Yael Yazdi -worked on GitHub, Design dialog box, Login page - the view (and small test),Add categories to array.
 
 Shira - Design dialog box, home page, Working with icons, Add categories to array.
 
-Malki -worked on Gitav, Working with icons(Find icons, rename images).
+Malki -worked on GitHub, Working with icons(Find icons, rename images).
 
 Sapir - Design dialog box.
 
-Michal - worked on Github(Round Summary) 
+Michal - worked on GitHub(Round Summary) 
 ## Schedule tasks:
 https://github.com/MichaLasry/ImageTalke/projects/1
 ## issues
@@ -36,7 +36,7 @@ https://github.com/MichaLasry/ImageTalke/issues
 # Retrospective :
 We linked the pages of the Categories by an array that found on the home page,In each category selection, the array is changed.
 
-Instead of a new page to add a contact - we created a dialog box that opens, fills and closes on the same page (on the home page), We added images to the fireBase.
+Instead of a new page to add a contact - we created a dialog box that opens, fills and closes on the same page (on the home page), We added images to the firebase.
 
 ### Process, Methods & Tools
 
@@ -69,7 +69,7 @@ we improved the regulatory, but routing categories pages is not working yet.
 
 **Working as a team:**
 
-Task devision was good, but the progress have been a little slowly.
+Task division was good, but the progress have been a little slowly.
 We'll improve the pace in the next round.
 
 ## [Customer page](https://github.com/MichaLasry/ImageTalke/wiki/Customer-Page)
@@ -91,16 +91,16 @@ Add-contact box dialog.
 Contacts page.
 
 
-### the implementaion in this iter is by CRC and Sequence Diagrams:
+### the implementation in this iter is by CRC and Sequence Diagrams:
 [CRC](https://github.com/MichaLasry/ImageTalke/wiki/CRC-Cards-&-Class-Diagrams)
 
 [Sequence](https://github.com/MichaLasry/ImageTalke/wiki/Behaviour-:-Sequence-and-or-State-Diagrams)
 
 
 # planning for iteration 3:
-* Arrange the Categories - a ruter that will do a transition between pages, an array of pictures, try to get a nice background design for the home page.
+* Arrange the Categories - a router that will do a transition between pages, an array of pictures, try to get a nice background design for the home page.
 * Conversion function - conversion the images to a sentence Each image should be converted to a word - adding words connecting between the images.
 * The image will move when clicked from the board to the sending box, and go up(send) when the user done.
 * Dialog box - it will show only the box without the white around, adding a picture - it will show + and not what is written there and it will be in square form.
 * Changing the pictures names.
-* Connection the log in to the fireBase.
+* Connection the log in to the firebase.
