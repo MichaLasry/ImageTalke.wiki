@@ -35,26 +35,21 @@ https://github.com/MichaLasry/ImageTalke/projects/1
 https://github.com/MichaLasry/ImageTalke/issues
 
 # Retrospective :
-We linked the pages of the Categories by an array that found on the home page,In each category selection, the array is changed.
-
-Instead of a new page to add a contact - we created a dialog box that opens, fills and closes on the same page (on the home page), We added images to the fireBase.
 
 ### Process, Methods & Tools
 
-Code is effective by using new ANGULAR2 tools. We used Visual Studio Code as our main developing environment. We worked at the same time so everyone worked on the same account to keep the changes.
-We added angular material to the project And we used it in the dialog box.
+
 
 # mainTaskBord:
 ![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/mainTaskBord3.png)
 # Velocity:
 **Strengths in this iteration:**
 
-The tasks' division for each member of the group, was efficient.
+
 
 **Iteration weaknesses:**
 
-Time estimation needs additional calculation.
-More detailed planning is needed to improve progress. That is, an accurate definition of the tasks, will facilitate understanding.
+
 
 **Product Status Now:**                                                        
 
@@ -66,18 +61,17 @@ More detailed planning is needed to improve progress. That is, an accurate defin
 
 **Regulatory Compliance:**
 
-we improved the regulatory, but routing categories pages is not working yet.
+
 
 **Working as a team:**
 
-Task devision was good, but the progress have been a little slowly.
-We'll improve the pace in the next round.
+
 
 ## [Customer page](https://github.com/MichaLasry/ImageTalke/wiki/Customer-Page)
 
 **Lessons from the lecture or practice:**
 
-Building the database was learned from the practice lesson.
+
 
 # Basic pages structure:
 
