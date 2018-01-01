@@ -4,7 +4,7 @@ An option to enter a new contact:
  we would like to introduce relevant contacts application as teacher, therapist, parents, Etc.
 To enter this data entry , go to the Contacts button and click Add/ Remove Contact.
 
-![crc (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/pic2.PNG)
+![crc (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/addContact.png)
 
 
 
