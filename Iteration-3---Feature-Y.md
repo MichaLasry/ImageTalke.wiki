@@ -12,22 +12,22 @@
 
 # Goals:
 * Arrange the Categories - a router that will do a transition between pages, an array of pictures, try to get a nice background design for the home page.
-* Conversion function - conversion the images to a sentence Each image should be converted to a word - adding words connecting between the images.
+* Conversion function - conversion the images to a sentence each image should be converted to a word - adding words connecting between the images.
 * The image will move when clicked from the board to the sending box, and go up(send) when the user done.
 * Dialog box - it will show only the box without the white around, adding a picture - it will show + and not what is written there and it will be in square form.
 * Changing the pictures names.
-* Connection the log in to the firebase.
+* Connection the login to the firebase.
 
 # Roles:
-Yael Yazdi -
+Yael - Arrange the Categories, change categories to arrays.
 
-Shira - 
+Shira - made the pictures move to text box.
 
-Malki -
+Malki - edit iter 3 in GitHub.
 
-Sapir -
+Sapir -Conversion function, naming pictures.
 
-Michal - 
+Michal - naming pictures, 
  
 ## Schedule tasks:
 https://github.com/MichaLasry/ImageTalke/projects/1
