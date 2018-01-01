@@ -103,4 +103,4 @@ Contacts page.
 * The image will move when clicked from the board to the sending box, and go up(send) when the user done.
 * Dialog box - it will show only the box without the white around, adding a picture - it will show + and not what is written there and it will be in square form.
 * Changing the pictures names.
-* Connection the log in to the firebase.
+* Connection the login to the firebase.
