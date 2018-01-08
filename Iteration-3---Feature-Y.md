@@ -80,7 +80,7 @@ send messege
 ![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/%D7%AA%D7%9E%D7%95%D7%A0%D7%AA%20%D7%9E%D7%A1%D7%9A%2C%20%D7%9B%D7%99%D7%AA%D7%95%D7%91.png)
 
 
-**Regulatory Compliance:**
+//**Regulatory Compliance:**
 
 
 
@@ -92,14 +92,10 @@ In this iteration the team was divided into separate jobs. Each team member work
 
 **Lessons from the lecture or practice:**
 
-
-
-
-
 Categories array: vehicles, emotions, animals, housewares, cookware, food, fruits, vegetales, games, social_networks, letters, numbers, shapes, colors, places.
 
 Add-contact box dialog.
-
+Edit the login function and 
 Contacts page.
 
 
