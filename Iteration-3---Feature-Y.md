@@ -75,14 +75,14 @@ The structure that the user entere into his account in the app -is complete, but
 -We opened a dialog box for add contact, include an option of apload a picture from his phone.                         
 -proper routing through the 'Login', 'add contact', to home page. 
 
-# screen shuts
+# screen shuts:
 
 **Regulatory Compliance:**
 
 
 
 **Working as a team:**
-
+In this iteration the team was divided into separate jobs. Each team member worked according to what was best in him. And so it was the most effective.
 
 
 
