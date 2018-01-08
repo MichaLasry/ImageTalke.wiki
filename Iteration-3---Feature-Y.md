@@ -101,4 +101,5 @@ Contacts page.
 
 
 # planning for iteration 4:
-
+Tests and repairs.
+we will make a sets of tests about our functions in the application.
