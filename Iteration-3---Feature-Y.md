@@ -59,11 +59,12 @@ The rest worked on the design of the app.
 ![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/mainTaskBord3.png)
 # Velocity:
 **Strengths in this iteration:**
+The functionality of converting images into words was fast.
+Very good teamwork.
+Extensive progress in the past week.
 
-
-
-**Iteration weaknesses:**
-
+**Weaknesses in this iteration:**
+The structure that the user entere into his account in the app -is complete, but the connection his account to database of firsbase.
 
 
 **Product Status Now:**                                                        
