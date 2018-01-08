@@ -48,12 +48,6 @@ The second was responsible for changing the sending functionality.
 The third was responsible for working on the report in Github.
 The rest worked on the design of the app.
 
-
-
-
-
-
-
 # mainTaskBord:
 ![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/picc.png)
 
@@ -75,7 +69,16 @@ The structure that the user entere into his account in the app -is complete, but
 -We opened a dialog box for add contact, include an option of apload a picture from his phone.                         
 -proper routing through the 'Login', 'add contact', to home page. 
 
-# screen shuts:
+# Screen shuts:
+add contact
+![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/%D7%90%D7%99%D7%A9%20%D7%A7%D7%A9%D7%A8.png)
+empty home page
+![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/%D7%AA%D7%9E%D7%95%D7%A0%D7%AA%20%D7%9E%D7%A1%D7%9A%20%D7%A8%D7%99%D7%A7.png)
+choose a items
+![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/%D7%A2%D7%9D%20%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA.png)
+send messege
+![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/%D7%AA%D7%9E%D7%95%D7%A0%D7%AA%20%D7%9E%D7%A1%D7%9A%2C%20%D7%9B%D7%99%D7%AA%D7%95%D7%91.png)
+
 
 **Regulatory Compliance:**
 
