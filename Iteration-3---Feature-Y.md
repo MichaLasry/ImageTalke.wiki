@@ -7,7 +7,7 @@
 6. [MainTaskBord - Photo](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Feature-Y#maintaskbord)
 7. [Velocity](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Feature-Y#velocity)
 8. [screen shuts](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Feature-Y#screen-shuts)
-9. [Planning for iteration 4](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Feature-Y#planning-for-iteration-3)
+9. [Planning for iteration 4](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Feature-Y#planning-for-iteration-4)
 
 # Goals:
 * Arrange the Categories - a router that will do a transition between pages, an array of pictures, try to get a nice background design for the home page.
