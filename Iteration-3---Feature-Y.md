@@ -76,6 +76,8 @@ The structure that the user entere into his account in the app -is complete, but
 -We opened a dialog box for add contact, include an option of apload a picture from his phone.                         
 -proper routing through the 'Login', 'add contact', to home page. 
 
+**screen shuts**
+
 **Regulatory Compliance:**
 
 
