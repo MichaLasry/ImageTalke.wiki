@@ -7,7 +7,6 @@
 6. [MainTaskBord - Photo](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Feature-Y#maintaskbord)
 7. [Velocity](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Feature-Y#velocity)
 8. [screen shuts](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Feature-Y#screen-shuts)
-
 9. [Planning for iteration 4](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Feature-Y#planning-for-iteration-3)
 
 # Goals:
@@ -76,7 +75,7 @@ The structure that the user entere into his account in the app -is complete, but
 -We opened a dialog box for add contact, include an option of apload a picture from his phone.                         
 -proper routing through the 'Login', 'add contact', to home page. 
 
-**screen shuts**
+# screen shuts
 
 **Regulatory Compliance:**
 
