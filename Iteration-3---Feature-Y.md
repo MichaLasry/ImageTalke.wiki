@@ -34,9 +34,24 @@ https://github.com/MichaLasry/ImageTalke/projects/1
 ## issues
 https://github.com/MichaLasry/ImageTalke/issues
 
-# Retrospective :
+# Retrospective:
+Organize all categories within arrays and within each category the collection of all the words that belong to it.
+When you click on words in the categories, they are raised to the posting location and only when you click Send, the sentence is moved to the conversation area.
+In this round we added the function that reads the assembled sentence when you press the call or send button.
+We uploaded the project to GitHub.
+We have connected the login to firebase.
 
 ### Process, Methods & Tools
+We used the images that we uploaded to firebase.
+We worked in this round very effectively by a clear division of roles.
+One was responsible for finishing the functionality of the categories.
+The second was responsible for changing the sending functionality.
+The third was responsible for working on the report in Github.
+The rest worked on the design of the app.
+
+
+
+
 
 
 
