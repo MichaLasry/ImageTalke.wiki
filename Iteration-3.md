@@ -75,6 +75,7 @@ The structure that the user entere into his account in the app -is complete, but
 -proper routing through the 'Login', 'add contact', to home page. 
 
 # Screen shuts:
+![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/login.jpg.png)
 add contact
 ![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/%D7%90%D7%99%D7%A9%20%D7%A7%D7%A9%D7%A8.png)
 empty home page
