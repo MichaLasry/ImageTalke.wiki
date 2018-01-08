@@ -41,6 +41,10 @@ We uploaded the project to GitHub.
 We have connected the login to firebase.
 
 ### Process, Methods & Tools
+* Angular2
+* Visual Studio Code.
+* Nosql, firebase database.
+* Firebase
 We used the images that we uploaded to firebase.
 We worked in this round very effectively by a clear division of roles.
 One was responsible for finishing the functionality of the categories.
