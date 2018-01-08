@@ -56,7 +56,7 @@ The rest worked on the design of the app.
 
 
 # mainTaskBord:
-![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/mainTaskBord3.png)
+![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/commit/f8a904cb4c27977134d96294e9000b510326afd4)
 # Velocity:
 **Strengths in this iteration:**
 The functionality of converting images into words was fast.
@@ -83,17 +83,13 @@ The structure that the user entere into his account in the app -is complete, but
 
 
 
-## [Customer page](https://github.com/MichaLasry/ImageTalke/wiki/Customer-Page)
+
 
 **Lessons from the lecture or practice:**
 
 
 
-# Basic pages structure:
 
-App sign-in page.
-
-Home page - linking to all pages.
 
 Categories array: vehicles, emotions, animals, housewares, cookware, food, fruits, vegetales, games, social_networks, letters, numbers, shapes, colors, places.
 
@@ -101,11 +97,6 @@ Add-contact box dialog.
 
 Contacts page.
 
-
-### the implementaion in this iter is by CRC and Sequence Diagrams:
-[CRC](https://github.com/MichaLasry/ImageTalke/wiki/CRC-Cards-&-Class-Diagrams)
-
-[Sequence](https://github.com/MichaLasry/ImageTalke/wiki/Behaviour-:-Sequence-and-or-State-Diagrams)
 
 
 # planning for iteration 4:
