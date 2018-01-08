@@ -56,7 +56,8 @@ The rest worked on the design of the app.
 
 
 # mainTaskBord:
-![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/commit/f8a904cb4c27977134d96294e9000b510326afd4)
+![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/projects/1)
+
 # Velocity:
 **Strengths in this iteration:**
 The functionality of converting images into words was fast.
