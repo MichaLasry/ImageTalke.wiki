@@ -45,6 +45,7 @@ We have connected the login to firebase.
 * Visual Studio Code.
 * Nosql, firebase database.
 * Firebase
+
 We used the images that we uploaded to firebase.
 We worked in this round very effectively by a clear division of roles.
 One was responsible for finishing the functionality of the categories.
