@@ -101,7 +101,7 @@ finish the function of connecting by what'sup.
 
 
 # planning for iteration 4:
-we planning to present our product to the customers and to get from them comments and opinion for it.
+we planning to present our product to the customers, and to get from them comments and opinion for it.
 also we wants to make a match to tablet form.
 Tests and repairs.
 we will make a sets of tests about our functions in the application.
