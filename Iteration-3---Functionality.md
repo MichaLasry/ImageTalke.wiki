@@ -36,14 +36,13 @@ https://github.com/MichaLasry/ImageTalke/issues
 # Retrospective:
 Organize all categories within arrays and within each category the collection of all the words that belong to it.
 When you click on words in the categories, they are raised to the posting location and only when you click Send, the sentence is moved to the conversation area.
-In this round we added the function that reads the assembled sentence when you press the call or send button.
+In this round we added the function that converts the sentence from images to words,we add a function that reads the assembled sentence when the user press the call or send button.
 We uploaded the project to GitHub.
-We have connected the login to firebase.
+we added the user and contact models.
 
 ### Process, Methods & Tools
 * Angular2
 * Visual Studio Code.
-* Nosql, firebase database.
 * Firebase
 
 We used the images that we uploaded to firebase.
