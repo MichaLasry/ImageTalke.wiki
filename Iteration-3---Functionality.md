@@ -3,7 +3,7 @@
 2. [Roles](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Functionality#roles)
 3. [Schedule tasks](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Functionality#schedule-tasks)
 4. [Issues](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Functionality#issues)
-5. [Round / Retrospective Summary](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Functionality#round-/-retrospective-summary)
+5. [Round / Retrospective Summary](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Functionality#retrospective)
 6. [MainTaskBord - Photo](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Functionality#maintaskbord)
 7. [Velocity](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Functionality#velocity)
 8. [screen shuts](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Functionality#screen-shuts)
