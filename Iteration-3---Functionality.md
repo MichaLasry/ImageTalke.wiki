@@ -96,6 +96,7 @@ Categories array: vehicles, emotions, animals, housewares, cookware, food, fruit
 Add-contact box dialog.
 Edit the login function and 
 Contacts page.
+finish the function of connecting by what'sup.
 
 
 
