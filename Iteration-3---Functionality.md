@@ -91,7 +91,7 @@ send messege:
 In this iteration the team was divided into separate jobs. Each team member worked according to what was best in him. And so it was the most effective.
 
 
-Categories array: vehicles, emotions, animals, housewares, cookware, food, fruits, vegetales, games, social_networks, letters, numbers, shapes, colors, places.
+Categories array: vehicles, emotions, animals, housewares, cookware, food, fruits, vegetales, games, social_networks, letters, numbers, shapes, colors, places,verbs, writing instruments, prepositions.
 
 Add-contact box dialog.
 Edit the login function and 
