@@ -1,5 +1,5 @@
 # Table of Contents:
-1. [Goals](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Feature-Y#goals)
+1. [Goals](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Functionality#goals)
 2. [Roles](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Feature-Y#roles)
 3. [Schedule tasks](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Feature-Y#schedule-tasks)
 4. [Issues](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Feature-Y#issues)
