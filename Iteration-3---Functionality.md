@@ -18,15 +18,15 @@
 * Connection the login to the firebase.
 
 # Roles:
-Yael - Arrange the Categories, change categories to arrays.
+Yael - Arrange the Categories, change categories to arrays,user and contact -models,Designs.
 
-Shira - made the pictures move to text box.
+Shira - made the pictures move to text box, user model,Dialog box.
 
-Malki - edit iter 3 in GitHub.
+Michal - work on GitHub,add icons and words.
 
-Sapir -Conversion function, naming pictures.
+Sapir -Conversion function, naming pictures, Design the home page.
 
-Michal - naming pictures, 
+Malki - edit iter 3 in GitHub,naming pictures,Designs,sending box, Dialog box.
  
 ## Schedule tasks:
 https://github.com/MichaLasry/ImageTalke/projects/1
