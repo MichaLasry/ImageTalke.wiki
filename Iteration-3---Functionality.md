@@ -50,6 +50,7 @@ We worked in this round very effectively by a clear division of roles.
 One was responsible for finishing the functionality of the categories.
 The second was responsible for changing the sending functionality.
 The third was responsible for working on the report in Github.
+the fourth - Two girls worked on the structures(and models) of the user and the contact.
 The rest worked on the design of the app.
 
 # mainTaskBord:
