@@ -1,13 +1,13 @@
 # Table of Contents:
 1. [Goals](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Functionality#goals)
-2. [Roles](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Feature-Y#roles)
-3. [Schedule tasks](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Feature-Y#schedule-tasks)
-4. [Issues](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Feature-Y#issues)
-5. [Round / Retrospective Summary](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Feature-Y#round-/-retrospective-summary)
-6. [MainTaskBord - Photo](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Feature-Y#maintaskbord)
-7. [Velocity](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Feature-Y#velocity)
-8. [screen shuts](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Feature-Y#screen-shuts)
-9. [Planning for iteration 4](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Feature-Y#planning-for-iteration-4)
+2. [Roles](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Functionality#roles)
+3. [Schedule tasks](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Functionality#schedule-tasks)
+4. [Issues](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Functionality#issues)
+5. [Round / Retrospective Summary](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Functionality#round-/-retrospective-summary)
+6. [MainTaskBord - Photo](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Functionality#maintaskbord)
+7. [Velocity](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Functionality#velocity)
+8. [screen shuts](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Functionality#screen-shuts)
+9. [Planning for iteration 4](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Functionality#planning-for-iteration-4)
 
 # Goals:
 * Arrange the Categories - a router that will do a transition between pages, an array of pictures, try to get a nice background design for the home page.
