@@ -107,3 +107,6 @@ also we wants to make a match to tablet form.
 
 Tests and repairs:
 we will make a sets of tests about our functions in the application.
+
+Finish connecting all the data to the firebase.
+
