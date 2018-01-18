@@ -22,7 +22,7 @@ Sapir -work on GitHub, and Connections with the Whatsapp.
 
 Malki - work on GitHub, Designs.
 
-## tests:
+## Tests:
 Test of writing long sentences - Succeeded
 
 ## Schedule tasks:
