@@ -47,3 +47,14 @@ https://github.com/MichaLasry/ImageTalke/issues
 * Angular2
 * Visual Studio Code.
 * Firebase
+
+# Velocity:
+**Strengths in this iteration:**
+* The meeting with the client was good. He liked the app's development so far and there were not many comments.
+* Our tests came out good.
+
+**Product Status Now:**  
+* We managed to read and write from the Fairbase.
+* The message is sent via the remote.
+* The design has improved.
+* The customer is satisfied.
