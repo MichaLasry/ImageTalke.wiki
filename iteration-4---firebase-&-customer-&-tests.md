@@ -58,3 +58,7 @@ https://github.com/MichaLasry/ImageTalke/issues
 * The message is sent via the remote.
 * The design has improved.
 * The customer is satisfied.
+
+# Screen shuts:
+**log in:**
+![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/login.PNG)
