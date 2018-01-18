@@ -1,5 +1,5 @@
 # Table of Contents:
-1. [Goals](https://github.com/MichaLasry/ImageTalke/wiki/Iteration-3---Functionality#goals)
+1. [Goals](https://github.com/MichaLasry/ImageTalke/wiki/iteration-4---firebase-&-customer-&-tests#goals)
 
 # Goals:
 * Finish connecting all the data to the firebase.
