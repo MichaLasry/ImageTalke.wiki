@@ -80,8 +80,12 @@ His data entered Fairbeace's database:
 
 # summery:
 ## Lessons learned from this project:
+* Planning early, breaking tasks and setting time slices are the cornerstones of an efficient development process- when the tasks were planed thoughtfully and was based on a single task derived from the previous one- performance was also faster and more efficient.
 
-A significant amount of time was spent on the planning stages.
-It is critical to fully understand the customer's requirments before beginning to develop the product.
-We did not have prior knowledge of Git , and the latest versions of Angular2.
-Inter-team communication is critical to efficiently utilize our time. 
+* Full coordination with the client optimizes the working process- when we were working closely with our client, Both us and our client- could understand while working how the service that the site provides work, what are our limitations and how to deal with them.
+* Teamwork and cooperation is key to the success of the project - when each team member felt belonged and connected to the project she invested a lot of strength into the tasks assigned to her, leading to more efficient code that works better.
+
+## Risks and Challenges
+
+One of the biggest challenges was dealing correctly with the pressure of time, the project was large and complex and needed planning time and setting priorities in order to get to the important stuff in the period of time that was given for them.
+Another challenge was learning new tools and new technologies.We have been working with unfamiliar tools and we have gained much knowledge in them. What helped us was the course lectures , exercise classes as well as many sites who publish articles on these subjects and sites where solutions to problems we encountered during development.
