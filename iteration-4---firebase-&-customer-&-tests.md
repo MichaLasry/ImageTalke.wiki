@@ -35,6 +35,8 @@ Malki - work on GitHub, Designs.
 * Checks to delete a word from the sentence - Succeeded
 * Check whether you can move from category to category without the sentence deleted - Succeeded
 
+we did another  manual testing, and fixed what was wrong.
+
 ## Schedule tasks:
 https://github.com/MichaLasry/ImageTalke/projects/1
 
