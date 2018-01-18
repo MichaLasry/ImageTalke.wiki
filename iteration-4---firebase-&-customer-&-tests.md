@@ -41,3 +41,9 @@ https://github.com/MichaLasry/ImageTalke/issues
 * Changing the pictures names.
 
 * Connection the login to the firebase.
+
+### Process, Methods & Tools
+
+* Angular2
+* Visual Studio Code.
+* Firebase
