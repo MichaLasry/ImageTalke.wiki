@@ -76,3 +76,12 @@ https://github.com/MichaLasry/ImageTalke/issues
 ![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/login.PNG)
 His data entered Fairbeace's database:
 ![dd (this one for is taken from basecamp - a project management service)]()
+
+
+# summery:
+## Lessons learned from this project:
+
+A significant amount of time was spent on the planning stages.
+It is critical to fully understand the customer's requirments before beginning to develop the product.
+We did not have prior knowledge of Git , and the latest versions of Angular2.
+Inter-team communication is critical to efficiently utilize our time. 
