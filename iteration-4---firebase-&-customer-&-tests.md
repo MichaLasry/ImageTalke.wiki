@@ -2,11 +2,9 @@
 1. [Goals](https://github.com/MichaLasry/ImageTalke/wiki/iteration-4---firebase-&-customer-&-tests#goals)
 2. [Roles](https://github.com/MichaLasry/ImageTalke/wiki/iteration-4---firebase-&-customer-&-tests#roles)
 3. [Tests](https://github.com/MichaLasry/ImageTalke/wiki/iteration-4---firebase-&-customer-&-tests#Tests)
-4. [Schedule tasks](https://github.com/MichaLasry/ImageTalke/wiki/iteration-4---firebase-&-customer-&-tests#Scheduletasks)
-5. [issues](https://github.com/MichaLasry/ImageTalke/wiki/iteration-4---firebase-&-customer-&-tests#issues)
-6. [Retrospective](https://github.com/MichaLasry/ImageTalke/wiki/iteration-4---firebase-&-customer-&-tests#Retrospective)
-7. [Velocity](https://github.com/MichaLasry/ImageTalke/wiki/iteration-4---firebase-&-customer-&-tests#Velocity)
-8. [Screen shuts](https://github.com/MichaLasry/ImageTalke/wiki/iteration-4---firebase-&-customer-&-tests#Screenshuts)
+4. [Retrospective](https://github.com/MichaLasry/ImageTalke/wiki/iteration-4---firebase-&-customer-&-tests#Retrospective)
+5. [Velocity](https://github.com/MichaLasry/ImageTalke/wiki/iteration-4---firebase-&-customer-&-tests#Velocity)
+6. [Screen shuts](https://github.com/MichaLasry/ImageTalke/wiki/iteration-4---firebase-&-customer-&-tests#Screenshuts)
 
 
 
@@ -31,7 +29,7 @@ Sapir -work on GitHub, and Connections with the Whatsapp.
 
 Malki - work on GitHub, Designs.
 
-## Tests:
+# Tests:
 * Test of writing long sentences - Succeeded
 * Checks to delete a word from the sentence - Succeeded
 * Check whether you can move from category to category without the sentence deleted - Succeeded
