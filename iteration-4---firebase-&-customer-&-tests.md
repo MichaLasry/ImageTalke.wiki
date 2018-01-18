@@ -5,6 +5,7 @@
 4. [Retrospective](https://github.com/MichaLasry/ImageTalke/wiki/iteration-4---firebase-&-customer-&-tests#retrospective)
 5. [Velocity](https://github.com/MichaLasry/ImageTalke/wiki/iteration-4---firebase-&-customer-&-tests#velocity)
 6. [Screen shuts](https://github.com/MichaLasry/ImageTalke/wiki/iteration-4---firebase-&-customer-&-tests#screen-shuts)
+7. [summery](https://github.com/MichaLasry/ImageTalke/wiki/iteration-4---firebase-&-customer-&-tests#summery)
 
 
 
