@@ -21,3 +21,9 @@ Michal - Connections with the Whatsapp, and design contacts.
 Sapir -work on GitHub, and Connections with the Whatsapp.
 
 Malki - work on GitHub,Designs.
+
+## Schedule tasks:
+https://github.com/MichaLasry/ImageTalke/projects/1
+
+## issues
+https://github.com/MichaLasry/ImageTalke/issues
