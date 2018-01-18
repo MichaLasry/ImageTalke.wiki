@@ -23,7 +23,7 @@ Sapir -work on GitHub, and Connections with the Whatsapp.
 Malki - work on GitHub, Designs.
 
 ## Tests:
-Test of writing long sentences - Succeeded
+* Test of writing long sentences - Succeeded
 
 ## Schedule tasks:
 https://github.com/MichaLasry/ImageTalke/projects/1
