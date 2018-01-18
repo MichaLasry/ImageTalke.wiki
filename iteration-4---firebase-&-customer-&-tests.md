@@ -1,7 +1,7 @@
 # Table of Contents:
 1. [Goals](https://github.com/MichaLasry/ImageTalke/wiki/iteration-4---firebase-&-customer-&-tests#goals)
 2. [Roles](https://github.com/MichaLasry/ImageTalke/wiki/iteration-4---firebase-&-customer-&-tests#roles)
-3. [Tests](https://github.com/MichaLasry/ImageTalke/wiki/iteration-4---firebase-&-customer-&-tests#Tests)
+3. [Tests](https://github.com/MichaLasry/ImageTalke/wiki/iteration-4---firebase-&-customer-&-tests#tests)
 4. [Retrospective](https://github.com/MichaLasry/ImageTalke/wiki/iteration-4---firebase-&-customer-&-tests#Retrospective)
 5. [Velocity](https://github.com/MichaLasry/ImageTalke/wiki/iteration-4---firebase-&-customer-&-tests#Velocity)
 6. [Screen shuts](https://github.com/MichaLasry/ImageTalke/wiki/iteration-4---firebase-&-customer-&-tests#Screenshuts)
