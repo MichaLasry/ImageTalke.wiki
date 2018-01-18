@@ -1,5 +1,13 @@
 # Table of Contents:
 1. [Goals](https://github.com/MichaLasry/ImageTalke/wiki/iteration-4---firebase-&-customer-&-tests#goals)
+2. [Roles](https://github.com/MichaLasry/ImageTalke/wiki/iteration-4---firebase-&-customer-&-tests#roles)
+3. [Tests](https://github.com/MichaLasry/ImageTalke/wiki/iteration-4---firebase-&-customer-&-tests#Tests)
+4. [Schedule tasks](https://github.com/MichaLasry/ImageTalke/wiki/iteration-4---firebase-&-customer-&-tests#Schedule tasks)
+5. [issues](https://github.com/MichaLasry/ImageTalke/wiki/iteration-4---firebase-&-customer-&-tests#issues)
+6. [Retrospective](https://github.com/MichaLasry/ImageTalke/wiki/iteration-4---firebase-&-customer-&-tests#Retrospective)
+7. [Velocity](https://github.com/MichaLasry/ImageTalke/wiki/iteration-4---firebase-&-customer-&-tests#Velocity)
+
+
 
 # Goals:
 * Finish connecting all the data to the firebase.
