@@ -25,6 +25,7 @@ Malki - work on GitHub, Designs.
 ## Tests:
 * Test of writing long sentences - Succeeded
 * Checks to delete a word from the sentence - Succeeded
+* Check whether you can move from category to category without the sentence deleted - Succeeded
 
 ## Schedule tasks:
 https://github.com/MichaLasry/ImageTalke/projects/1
