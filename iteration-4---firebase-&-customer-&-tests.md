@@ -11,3 +11,13 @@
 * Tests and repairs:
   to make a sets of tests about our functions in the application.
 
+# Roles:
+Yael - made Connections to the firebase - read and write from the firebase.
+
+Shira - made Connections to the firebase - read and write from the firebase.
+
+Michal - Connections with the Whatsapp, and design contacts.
+
+Sapir -work on GitHub, and Connections with the Whatsapp.
+
+Malki - work on GitHub,Designs.
