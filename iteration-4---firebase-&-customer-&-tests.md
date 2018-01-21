@@ -76,9 +76,9 @@ https://github.com/MichaLasry/ImageTalke/issues
 
 # Screen shuts:
 **data entry in the log in:**
-![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/login.PNG)
+![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/login.JPG)
 his data entered Fairbeace's database:
-![dd (this one for is taken from basecamp - a project management service)]()
+![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/firebase.JPG)
 
 
 # summery:
