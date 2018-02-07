@@ -15,6 +15,6 @@
 * הוספת תמונות ע"י המטופל.
 * הקראה הקולית של המשפט המורכב.
 * שליחת הודעה לאיש הקשר (ע"י WhatsApp) ומאיש הקשר.
-# 6. [סקר לקוח](https://github.com/MichaLasry/ImageTalke/wiki/%D7%AA%D7%91%D7%A0%D7%99%D7%AA-%D7%A1%D7%99%D7%9B%D7%95%D7%9D-%D7%A1%D7%A7%D7%A8-%D7%93%D7%A8%D7%99%D7%A9%D7%95%D7%AA-%D7%AA%D7%95%D7%9B%D7%A0%D7%94)
+# 6. [תבנית סיכום סקר דרישות תוכנה](https://github.com/MichaLasry/ImageTalke/wiki/%D7%AA%D7%91%D7%A0%D7%99%D7%AA-%D7%A1%D7%99%D7%9B%D7%95%D7%9D-%D7%A1%D7%A7%D7%A8-%D7%93%D7%A8%D7%99%D7%A9%D7%95%D7%AA-%D7%AA%D7%95%D7%9B%D7%A0%D7%94)
 
 </div>
