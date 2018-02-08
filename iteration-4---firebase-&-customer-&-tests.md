@@ -87,6 +87,9 @@ https://github.com/MichaLasry/ImageTalke/issues
 
 ![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/addcontact2.png)
 
+![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/add2.PNG)
+
+
 # summery:
 ## Lessons learned from this project:
 * Planning early, breaking tasks and setting time slices are the cornerstones of an efficient development process- when the tasks were planed thoughtfully and was based on a single task derived from the previous one- performance was also faster and more efficient.
