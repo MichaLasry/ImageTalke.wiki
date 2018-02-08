@@ -83,6 +83,10 @@ https://github.com/MichaLasry/ImageTalke/issues
 
 ![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/firebase.JPG)
 
+**add contact:**
+
+![dd (this one for is taken from basecamp - a project management service)]
+(https://github.com/MichaLasry/ImageTalke/blob/master/images/addcontact.PNG)
 
 # summery:
 ## Lessons learned from this project:
