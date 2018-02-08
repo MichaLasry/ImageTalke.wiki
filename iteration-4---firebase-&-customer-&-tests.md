@@ -14,7 +14,7 @@
 
 *  to present our product to the customer, and to get from him comments and opinion for it.
 
-*  to make a match to tablet form.
+*  Connect to FireBase - to match a tablet form.
 
 * Tests and repairs:
   to make a sets of tests about our functions in the application.
