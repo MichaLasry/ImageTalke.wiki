@@ -12,7 +12,7 @@
 # Goals:
 * Finish connecting all the data to the firebase.
 
-*  Get customer's opinion on the product, make Adjustments by his comments.
+*  Get customer's opinion on the product, make adjustments by his comments.
 
 *  Connect to FireBase - to match a tablet form.
 
