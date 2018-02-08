@@ -85,8 +85,7 @@ https://github.com/MichaLasry/ImageTalke/issues
 
 **add contact:**
 
-![dd (this one for is taken from basecamp - a project management service)]
-(https://github.com/MichaLasry/ImageTalke/blob/master/images/addcontact.PNG)
+![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/addcontact2.png)
 
 # summery:
 ## Lessons learned from this project:
