@@ -24,7 +24,7 @@ Yael - made Connections to the firebase - read and write from the firebase,Conne
 
 Shira -Work on selecting the contact, read and write from the firebase,Connections with the Whatsapp.
 
-Michal - design contacts,Project Summary Presentation.
+Michal - design contacts, Project Summary Presentation.
 
 Sapir -work on GitHub, and Connections with the Whatsapp,Project Summary Presentation,Final Designs.
 
