@@ -14,7 +14,7 @@
 
 *  Get customer's opinion on the product, make adjustments by his comments.
 
-*  Connect to FireBase - to match a tablet form.
+*  Connect to FireBase - Upload our project to the FireBase to get an URL that we can use on tablet / IPhone.
 
 * Tests and repairs:
   to make a sets of tests about our functions in the application.
