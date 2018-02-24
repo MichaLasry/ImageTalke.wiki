@@ -20,15 +20,15 @@
   to make a sets of tests about our functions in the application.
 
 # Roles:
-Yael - made Connections to the firebase - read and write from the firebase.
+Yael - made Connections to the firebase - read and write from the firebase,Connections with the Whatsapp.
 
-Shira - made Connections to the firebase - read and write from the firebase.
+Shira - made Connections to the firebase - read and write from the firebase,Connections with the Whatsapp.
 
-Michal - Connections with the Whatsapp, and design contacts.
+Michal - design contacts.
 
-Sapir -work on GitHub, and Connections with the Whatsapp.
+Sapir -work on GitHub, and Connections with the Whatsapp,Project Summary Presentation.
 
-Malki - work on GitHub, Designs.
+Malki - work on GitHub,Connections with the Whatsapp,Project Summary Presentation, Designs.
 
 # Tests:
 * Test of writing long sentences - Succeeded
