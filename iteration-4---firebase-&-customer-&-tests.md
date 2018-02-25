@@ -96,6 +96,13 @@ The mother was chosen as the contact:
 
 ![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/contact%20choosen.PNG)
 
+Sending a message to Mom:
+
+![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/akhj%2C%20vusgv.PNG)
+
+![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/%D7%95%D7%95%D7%A6%D7%90%D7%A4.PNG)
+
+
 # summery:
 ## Lessons learned from this project:
 * Planning early, breaking tasks and setting time slices are the cornerstones of an efficient development process- when the tasks were planed thoughtfully and was based on a single task derived from the previous one- performance was also faster and more efficient.
