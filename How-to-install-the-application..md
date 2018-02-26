@@ -4,11 +4,11 @@ To install the application, follow these instructions:
 
 # Create an executable folder:
 
-mkdir TM-APP
+mkdir ImageTalke-APP
 
-cd TM-APP
+cd Imagetalke-APP
 
-git clone https://github.com/Rut-B/TM-COSMETICS.git
+git clone https://github.com/MichaLasry/ImageTalke.git
 
 ###  Now all the code and information is in your possession.
 
