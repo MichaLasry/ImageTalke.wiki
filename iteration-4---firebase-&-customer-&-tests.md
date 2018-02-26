@@ -48,7 +48,7 @@ https://github.com/MichaLasry/ImageTalke/projects/1
 https://github.com/MichaLasry/ImageTalke/issues
 ![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/the_issues.png)
 # Retrospective:
-[Application status -screenshots](https://github.com/MichaLasry/ImageTalke/wiki/application-status)
+### [Application status -screenshots](https://github.com/MichaLasry/ImageTalke/wiki/application-status)
 
 
 * Arrange the Categories - a router that will do a transition between pages, an array of pictures, try to get a nice background design for the home page.
@@ -89,11 +89,11 @@ https://github.com/MichaLasry/ImageTalke/issues
 * Teamwork and cooperation is key to the success of the project - when each team member felt belonged and connected to the project she invested a lot of strength into the tasks assigned to her, leading to more efficient code that works better.
 
 ### Distribution (URL of ImageTalk):
-[ImageTalk](https://imagetalk-76424.firebaseapp.com)
+### [ImageTalk](https://imagetalk-76424.firebaseapp.com)
 
 ## Risks and Challenges
 
 One of the biggest challenges was dealing correctly with the pressure of time, the project was large and complex and needed planning time and setting priorities in order to get to the important stuff in the period of time that was given for them.
 Another challenge was learning new tools and new technologies.We have been working with unfamiliar tools and we have gained much knowledge in them. What helped us was the course lectures , exercise classes as well as many sites who publish articles on these subjects and sites where solutions to problems we encountered during development.
 ## project summary
-[project-summary](https://github.com/MichaLasry/ImageTalke/wiki/project-summary.)
+### [project-summary](https://github.com/MichaLasry/ImageTalke/wiki/project-summary.)
