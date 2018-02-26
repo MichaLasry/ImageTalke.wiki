@@ -41,7 +41,8 @@ we did another  manual testing, and fixed what was wrong.
 https://github.com/MichaLasry/ImageTalke/projects/1
 ## Schedule tasks before:
 ![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/bord%20before.png)
-
+## Schedule tasks after:
+![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/bord%20after.png)
 
 
 ## issues
