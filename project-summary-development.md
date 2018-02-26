@@ -4,11 +4,11 @@ In general, we saw that the length of the rounds we chose was appropriate and we
 
 ## The three main lessons we learned from the project:
 
-The importance of understanding the requirements in depth before development - and by doing so we understand better what product we want to develop and what functionality is required, and in addition it helped us focus on developing the essential things for the project first (especially important in developing a project in such a short time).
+* The importance of understanding the requirements in depth before development - and by doing so we understand better what product we want to develop and what functionality is required, and in addition it helped us focus on developing the essential things for the project first (especially important in developing a project in such a short time).
 
-Effective work in the team - efficient division of tasks between the developers, learning a good form of communication in the team and more
+* Effective work in the team - efficient division of tasks between the developers, learning a good form of communication in the team and more
 
-Open source work - This enabled the team to help each other easily (even remotely), to improve code that is written by another, to use code that someone else has already written (to reuse the code and not to reinvent the wheel).
+*Open source work - This enabled the team to help each other easily (even remotely), to improve code that is written by another, to use code that someone else has already written (to reuse the code and not to reinvent the wheel).
 
 In general, the distribution to the people worked very well, and the planning was right. The least that worked well was the division into pairs, which were suitable for them and worked fine but there were couples who were less suited and eventually worked more independently than a couple.
 
