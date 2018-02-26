@@ -2,7 +2,7 @@ To install the application, follow these instructions:
 
 (Requires support for GIT commands)
 
-Create an executable folder:
+# Create an executable folder:
 
 mkdir TM-APP
 
@@ -10,7 +10,7 @@ cd TM-APP
 
 git clone https://github.com/Rut-B/TM-COSMETICS.git
 
-Now all the code and information is in your possession.
+# Now all the code and information is in your possession.
 
 In order to run you must support the node.js environment. You can download from here: https://nodejs.org/
 
@@ -24,4 +24,5 @@ npm insatall
 And lectured:
 
 ng serve -o
+
 Successfully!
