@@ -88,7 +88,8 @@ https://github.com/MichaLasry/ImageTalke/issues
 
 * Full coordination with the client optimizes the working process- when we were working closely with our client, Both us and our client- could understand while working how the service that the site provides work, what are our limitations and how to deal with them.
 * Teamwork and cooperation is key to the success of the project - when each team member felt belonged and connected to the project she invested a lot of strength into the tasks assigned to her, leading to more efficient code that works better.
-# Distribution (URL of IMAGETALK):
+
+** Distribution (URL of IMAGETALK):**
 [ImageTalk](https://imagetalk-76424.firebaseapp.com)
 
 ## Risks and Challenges
