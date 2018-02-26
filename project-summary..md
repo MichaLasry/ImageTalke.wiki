@@ -3,4 +3,4 @@
 ##  [the application Code:](https://github.com/MichaLasry/ImageTalke/tree/master/src)
 ## [application installation:](https://github.com/MichaLasry/ImageTalke/wiki/How-to-install-the-application.)
 ## [Presentation](https://github.com/MichaLasry/ImageTalke/blob/master/Image%20Talk.pdf)
-##  [project summary development:]()
+##  [project summary development:](https://github.com/MichaLasry/ImageTalke/wiki/project-summary-development)
