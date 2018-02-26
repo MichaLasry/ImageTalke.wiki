@@ -1,3 +1,3 @@
 # project summary:
-## [the application:](https://github.com/MichaLasry/ImageTalke/wiki/application-status)
+### [the application:](https://github.com/MichaLasry/ImageTalke/wiki/application-status)
 
