@@ -1,5 +1,5 @@
 ### status of application page:
-the login:
+## the login:
 **data entry in the log in:**
 
 ![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/%D7%9C%D7%95%D7%92%D7%90%D7%99%D7%9F.PNG)
@@ -8,6 +8,10 @@ the login:
 
 
 ![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/%D7%A4%D7%99%D7%99%D7%A8%D7%91%D7%99%D7%A1.PNG)
+## home page:
+
+![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/Home_page.png)
+
 
 **add contact:**
 
