@@ -95,3 +95,5 @@ https://github.com/MichaLasry/ImageTalke/issues
 
 One of the biggest challenges was dealing correctly with the pressure of time, the project was large and complex and needed planning time and setting priorities in order to get to the important stuff in the period of time that was given for them.
 Another challenge was learning new tools and new technologies.We have been working with unfamiliar tools and we have gained much knowledge in them. What helped us was the course lectures , exercise classes as well as many sites who publish articles on these subjects and sites where solutions to problems we encountered during development.
+## project summary
+[project-summary](https://github.com/MichaLasry/ImageTalke/wiki/project-summary.)
