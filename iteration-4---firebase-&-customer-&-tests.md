@@ -4,7 +4,7 @@
 3. [Tests](https://github.com/MichaLasry/ImageTalke/wiki/iteration-4---firebase-&-customer-&-tests#tests)
 4. [Retrospective](https://github.com/MichaLasry/ImageTalke/wiki/iteration-4---firebase-&-customer-&-tests#retrospective)
 5. [Velocity](https://github.com/MichaLasry/ImageTalke/wiki/iteration-4---firebase-&-customer-&-tests#velocity)
-7. [summery](https://github.com/MichaLasry/ImageTalke/wiki/iteration-4---firebase-&-customer-&-tests#summery)
+7. [summary](https://github.com/MichaLasry/ImageTalke/wiki/iteration-4---firebase-&-customer-&-tests#summery)
 
 
 
@@ -81,7 +81,7 @@ https://github.com/MichaLasry/ImageTalke/issues
 * The customer is satisfied
 
 
-# summery:
+# summary:
 ## Lessons learned from this project:
 * Planning early, breaking tasks and setting time slices are the cornerstones of an efficient development process- when the tasks were planed thoughtfully and was based on a single task derived from the previous one- performance was also faster and more efficient.
 
