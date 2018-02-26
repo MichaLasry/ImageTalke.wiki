@@ -1,5 +1,5 @@
 # project summary:
 ### [the application:](https://github.com/MichaLasry/ImageTalke/wiki/application-status)
 ### [the application Code:](https://github.com/MichaLasry/ImageTalke/tree/master/src)
-### [application installation:]()
+### [application installation:](https://github.com/MichaLasry/ImageTalke/wiki/How-to-install-the-application.)
 
