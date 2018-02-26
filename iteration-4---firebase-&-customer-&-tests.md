@@ -47,7 +47,7 @@ https://github.com/MichaLasry/ImageTalke/projects/1
 
 ## issues
 https://github.com/MichaLasry/ImageTalke/issues
-![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/issues.png)
+![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/the_issues.png)
 # Retrospective:
 [Application status -screenshots](https://github.com/MichaLasry/ImageTalke/wiki/application-status)
 
