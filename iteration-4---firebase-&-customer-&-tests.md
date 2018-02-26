@@ -101,6 +101,9 @@ https://github.com/MichaLasry/ImageTalke/issues
 
 ![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/contact%20choosen.PNG)
 
+**The patient chooses the pictures according to what he wants to say:**
+
+![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/add_mom.png)
 **Sending a message to Mom by Whatsapp:**
 
 ![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/akhj%2C%20vusgv.PNG)
