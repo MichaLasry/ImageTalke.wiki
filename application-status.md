@@ -29,7 +29,7 @@ on this page, we'll show how the app pages look and how they work
 **The patient chooses the pictures according to what he wants to say:**
 
 ![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/add_mom.png)
-**The sentence is called to the user, and Sending a message to Mom by Whatsapp:**
+**The application read the sentence, and Sending a message to Mom by Whatsapp:**
 
 ![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/akhj%2C%20vusgv.PNG)
 
