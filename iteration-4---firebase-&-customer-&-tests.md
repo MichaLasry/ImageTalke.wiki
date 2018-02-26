@@ -19,11 +19,11 @@
   to make a sets of tests about our functions in the application.
 
 # Roles:
-Yael - made Connections to the firebase - read and write from the firebase,Connections with the Whatsapp.
+Yael - made Connections to the firebase, read and write from the firebase,Connections with the Whatsapp, work on GitHub.
 
 Shira -Work on selecting the contact, read and write from the firebase,Connections with the Whatsapp.
 
-Michal - design contacts, Project Summary Presentation.
+Michal - work on GitHub, design contacts, Project Summary Presentation.
 
 Sapir -work on GitHub, and Connections with the Whatsapp,Project Summary Presentation,Final Designs.
 
