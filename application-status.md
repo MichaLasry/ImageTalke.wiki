@@ -1,4 +1,5 @@
 ### status of application page:
+on this page, we'll show how the app pages look and how they work
 ## the login:
 **data entry in the log in:**
 
