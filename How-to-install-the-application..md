@@ -10,7 +10,7 @@ cd TM-APP
 
 git clone https://github.com/Rut-B/TM-COSMETICS.git
 
-# Now all the code and information is in your possession.
+###  Now all the code and information is in your possession.
 
 In order to run you must support the node.js environment. You can download from here: https://nodejs.org/
 
