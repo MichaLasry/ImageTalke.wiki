@@ -39,6 +39,10 @@ we did another  manual testing, and fixed what was wrong.
 
 ## Schedule tasks:
 https://github.com/MichaLasry/ImageTalke/projects/1
+## Schedule tasks before:
+![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/bord%20before.png)
+
+
 
 ## issues
 https://github.com/MichaLasry/ImageTalke/issues
