@@ -47,7 +47,7 @@ https://github.com/MichaLasry/ImageTalke/projects/1
 
 ## issues
 https://github.com/MichaLasry/ImageTalke/issues
-
+![dd (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/ImageTalke/blob/master/images/issues.png)
 # Retrospective:
 
 * Arrange the Categories - a router that will do a transition between pages, an array of pictures, try to get a nice background design for the home page.
