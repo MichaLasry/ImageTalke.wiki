@@ -21,13 +21,13 @@
 # Roles:
 Yael - made Connections to the firebase, read and write from the firebase,Connections with the Whatsapp, work on GitHub.
 
-Shira -Work on selecting the contact, read and write from the firebase,Connections with the Whatsapp.
+Shira - Work on selecting the contact, read and write from the firebase,Connections with the Whatsapp.
 
 Michal - work on GitHub, design contacts, Project Summary Presentation.
 
-Sapir -work on GitHub, and Connections with the Whatsapp,Project Summary Presentation,Final Designs.
+Sapir -work on GitHub, Connections with the Whatsapp,Project Summary Presentation,Final Designs.
 
-Malki - work on GitHub,Connections with the Whatsapp,Project Summary Presentation,Final Designs.
+Malki - work on GitHub, Connections with the Whatsapp,Project Summary Presentation,Final Designs.
 
 # Tests:
 * Test of writing long sentences - Succeeded
