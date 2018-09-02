@@ -1,5 +1,5 @@
 # About ImageTalk
-The ImageTalk application allows people with speech disabilities to communicate continuously.
+The ImageTalk application allows people with talk disabilities to communicate continuously.
 
 An application designed to facilitate and allow communication with children with speech disabilities by allowing the child to compile a sentence from pictures that will be displayed in the application screen and sorted by categories such as food, play, movies, sleep, readings, etc.
 
