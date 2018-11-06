@@ -16,11 +16,11 @@
 * Continue to build the database.
 
 #  roles:
-* Yael - Work on the Github, Rauter , login page.
+* Yael - Work on the Github, Rauter, login page.
 * Shira - Github, home page
-* Sapir - rauter, home page - design.
-* Michal -Github -Summary presentation,firebase.
-* Malky -Github -Summary presentation,customer Survey.
+* Sapir - router, homepage - design.
+* Michal -Github -Summary presentation, firebase.
+* Malky -Github -Summary presentation, customer Survey.
 
 ## Schedule tasks:
 https://github.com/MichaLasry/ImageTalke/projects/1
@@ -30,11 +30,11 @@ https://github.com/MichaLasry/ImageTalke/issues
 # Round Summary:
 [presentation](https://github.com/MichaLasry/ImageTalke/blob/master/images/%D7%96%D7%A1%D7%A7%D7%A8%20%D7%A1%D7%91%D7%911.pptx)
 # Retrospective  :
-The product contains a well-connected basic structure which includes preparation for dynamic presentation by users. In addition, we have added new components and the application has a broader meaning than the past. we also make a contacts page with a function of attaches a picture to his profile;
+The product contains a well-connected basic structure which includes preparation for the dynamic presentation by users. In addition, we have added new components and the application has a broader meaning than the past. we also make a contacts page with a function of attaches a picture to his profile;
 
 **Process, Methods & Tools**
 
-Code is effective by using new ANGULAR2 tools. We used Visual Studio Code as our main developing environment. Each of us written his code on his own local machine while we performed the actual merging, building and compiling on a single machine. In order to enable registration we have made use of Firebase by open an common account at Gmail.
+The code is effective by using new ANGULAR2 tools. We used Visual Studio Code as our main developing environment. Each of us written his code on his own local machine while we performed the actual merging, building and compiling on a single machine. In order to enable registration, we have made use of Firebase by open an common account at Gmail.
 
 
 
@@ -46,13 +46,13 @@ Tracking for first time experience.
 
 **Strengths in this iteration:**
 
-The division of tasks for each member of the group, and the provision of dead time to the end of the assignment, proved to be more efficient.
+The division of tasks for each member of the group, and the provision of dead time to the end of the assignment proved to be more efficient.
 
 **Inertia weaknesses:**
 
 Failure to give proper time for the task of the week.
 **Product Status Now:**
-We have a general skeleton for the main page, and a page for each category.
+We have a general skeleton for the main page and a page for each category.
 We have a general page for the LOGIN.
 
 **Regulatory Compliance:**
@@ -71,13 +71,13 @@ Construction of a router for the project.
 Opening Mail and FireBase Group and uploading images to FireBase.
 
 # Current product status:
-The product status: we design the pages: logIn page, home page,add contact page,add category page, category pages: animals, emotions, housewares, vehicles, and forms.
+The product status: we design the pages: login page, home page, add a contact page, add category page, category pages: animals, emotions, housewares, vehicles, and forms.
 
-We made a rafter between the pages, and uploading images to FireBase. 
+We made a rafter between the pages and uploading images to FireBase. 
 ## Basic structure of the pages:
 App sign-in page.
 
-Home page - linking to all pages.
+Homepage - linking to all pages.
 
 Category pages: shapes, emotions, animals, housewares, vehicles.
 
@@ -86,7 +86,7 @@ Add-contact page.
 Contacts page.
 
 We created a routing between the pages by Router.
-### the implementaion in this iter is by CRC:
+### the implementation in this iter is by CRC:
 https://github.com/MichaLasry/ImageTalke/wiki/CRC-Cards-&-Class-Diagrams
 
 ### planning for iteration 2:
